@@ -1,0 +1,7 @@
+Roboto
+Copyright 2011 Google Inc. All Rights Reserved.
+Licensed under the Apache License, Version 2.0. See Roboto-Apache-2.0.txt.
+
+IBM Plex Mono
+Copyright 2017 IBM Corp. with Reserved Font Name "Plex".
+Licensed under the SIL Open Font License, Version 1.1. See IBMPlexMono-OFL.txt.

@@ -1,0 +1,48 @@
+/* DeLeon Systems design tokens.
+   Standalone on purpose: a sister site can reuse this file alone.
+   Named fonts fall back if their files are not loaded. */
+
+:root {
+  /* Colour. Ratios below are against --bg unless noted. */
+  --bg: #0a0a0a;
+  --panel: #131311;
+  --panel-2: #1a1916;
+  --fg: #f3efe6;          /* 17.3:1 */
+  --text: #ddd7c9;        /* 13.8:1 */
+  --muted: #b8b3a6;       /* 9.5:1 */
+  --gold: #e8c587;        /* 12.0:1 — text, links, buttons, focus-adjacent accents */
+  --gold-deep: #b8924f;   /* 6.9:1 — large text and control borders */
+  --gold-hover: #f3dca8;
+  --ink: #0a0a0a;
+  --focus: #f8d382;
+  /* Decorative only. Both sit below 3:1, so they are not for text,
+     control boundaries, or state. */
+  --gold-line: #6b5a36;
+  --edge: #2e2b25;
+
+  /* Type */
+  --font-sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Layout */
+  --max: 1240px;
+  --gutter: clamp(1.5rem, 7vw, 8rem);
+  --section: clamp(3.5rem, 6.8vw, 7rem);
+  --measure: 44rem;
+
+  /* Spacing: 4, 8, 12, 16, 24, 32, 48, 72, 112 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
