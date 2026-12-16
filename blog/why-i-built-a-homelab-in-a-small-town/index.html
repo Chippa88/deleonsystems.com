@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101819">
+<meta name="description" content="This is the first post on this blog. I want to explain why I built a homelab, what is running on it now, and what I hope to get out of it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Why I built a homelab in a small town | Chip Sineath">
+<meta property="og:description" content="This is the first post on this blog. I want to explain why I built a homelab, what is running on it now, and what I hope to get out of it.">
+<meta property="og:site_name" content="DeLeon Systems">
+<title>Why I built a homelab in a small town | Chip Sineath</title>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:image" content="https://deleonsystems.com/assets/chip-sineath-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chip Sineath, enterprise technology operations • DeLeon Systems engineering portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://deleonsystems.com/blog/why-i-built-a-homelab-in-a-small-town/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap navrow"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#field-notes">Field notes</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a class="navcontact" href="/#contact">Contact</a></nav></div></header>
+<main id="main" class="article wrap">
+    <a class="back" href="/blog/">Back to blog</a>
+    <p class="over">Blog · <time datetime="2026-12-16">December 16, 2026</time></p>
+    <h1>Why I built a homelab in a small town</h1>
+    <div class="bodycopy">
+      <p>I live in a small town in northeast Oklahoma. I work nights. When I get home in the morning, the house is quiet for a while, and that is when I do most of my building.</p>
+      <p>This is the first post on this blog. I want to explain why I built a homelab, what is running on it now, and what I hope to get out of it.</p>
+      <section>
+        <h2>Why I started</h2>
+        <p>Where I live, there is no local internet provider office to walk into and no IT shop down the road to call when something breaks. If the internet goes down or a setting gets changed, the fix is usually on me. I could wait on a phone line, or I could learn how the thing works.</p>
+        <p>I chose to learn.</p>
+        <p>There is a bigger reason too. A lot of the technology in a home is rented. The apps live on someone else's servers. The settings live in someone else's account. If the company changes the rules or shuts the service down, you go along with it. I wanted more of my tech to belong to me. I wanted to know where my data sits and who can see it.</p>
+        <p>And I like this stuff. Taking a machine apart, figuring out why it won't boot, and getting it working again is satisfying in a way that is hard to explain to someone who doesn't do it.</p>
+      </section>
+      <section>
+        <h2>What a homelab is</h2>
+        <p>A homelab is a small set of computers and network gear at home that you run yourself. People use them to learn, to host their own services, and to try things without paying a monthly fee for each one.</p>
+        <p>Mine started small and grew piece by piece. I didn't buy a rack of expensive servers. I used hardware that made sense for a tight budget, including equipment that was already sitting around.</p>
+      </section>
+      <section>
+        <h2>What's running now</h2>
+        <p>Here is what the lab looks like today, in plain terms.</p>
+        <p><strong>One mini PC does most of the work.</strong> It is an HP ProDesk running Proxmox, which is free software that lets one computer run several separate virtual machines. Each virtual machine acts like its own computer, so one small box can do several jobs.</p>
+        <p><strong>A virtual firewall.</strong> One of those virtual machines runs OPNsense, a firewall. It sits between my home network and the internet. It also splits the network into separate segments, so devices that don't need to talk to each other don't have to. That keeps one problem from spreading to everything else.</p>
+        <p><strong>Remote access with Tailscale.</strong> Tailscale is a private network that connects my own devices to each other over the internet. It lets me reach the lab when I'm away from home without opening the front door of the network to everyone.</p>
+        <p><strong>Ad blocking and DNS with AdGuard Home.</strong> DNS is the phone book of the internet. It turns a website name into an address. AdGuard Home handles those lookups for my network and blocks a lot of ads and trackers before they load.</p>
+        <p><strong>Monitoring with Uptime Kuma.</strong> Uptime Kuma checks that my services are up. If something stops responding, I find out instead of guessing.</p>
+        <p><strong>Nightly backups.</strong> The lab backs itself up every night. If an update or a mistake breaks something, I have a copy to go back to.</p>
+        <p><strong>A managed switch.</strong> A Cisco managed switch connects the wired devices and carries the separate network segments. "Managed" means I can configure it instead of just plugging cables in.</p>
+        <p><strong>A family dashboard.</strong> An old HP touchscreen all-in-one sits out as a dashboard screen for the house. It was headed for a closet. Now it has a job.</p>
+        <p><strong>Local AI models.</strong> A 5TB drive holds an archive of open-source AI models that I can run on my own hardware. I like the idea of AI that runs at home, where the data doesn't leave the house.</p>
+        <p><strong>Starlink for internet.</strong> My internet comes from Starlink. Out here, that is what makes a solid connection possible.</p>
+      </section>
+      <section>
+        <h2>What happened today</h2>
+        <p>Today the whole lab got patched and rebooted. Backups were taken first, before anything was updated. That order matters. If an update goes wrong, there is a good copy to restore.</p>
+        <p>I also set up scripts for the routine work: a health report that shows the state of the lab, a check that confirms the backups are good, and an update script. The goal is to spend less time doing the same checks by hand and more time learning the next thing.</p>
+      </section>
+      <section>
+        <h2>What I'm learning</h2>
+        <p>Most of what I know about this lab came from breaking something and fixing it. A firewall rule that blocks the wrong traffic. A backup you thought was running. A reboot that doesn't come back the way you expected. Each one costs some time and teaches something you remember.</p>
+        <p>Working nights shapes how I do this. My free time comes in odd windows, often early in the morning. So I try to set things up so they run on their own, with backups and checks in place, instead of needing me to watch them.</p>
+      </section>
+      <section>
+        <h2>Why I'm writing this down</h2>
+        <p>Part of it is for me. Writing forces me to understand what I built.</p>
+        <p>Part of it is for anyone else in a small town who wants to own more of their tech and doesn't know where to start. You don't need a data center. You need one decent machine, some patience, and a willingness to read the error message.</p>
+        <p>I'll post here as the lab grows, including what worked and what didn't. If you're building something similar, or thinking about it, I hope some of it helps.</p>
+      </section>
+    </div>
+    <div class="artlinks"><a href="/blog/">All posts</a></div>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><div class="footlinks"><a href="/resume/">Résumé</a><a href="https://github.com/Chippa88">GitHub</a><a href="mailto:chip.sineath92@gmail.com">Email Chip</a></div></div></footer>
+</body>
+</html>
