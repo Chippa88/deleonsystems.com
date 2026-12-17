@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101819">
+<meta name="description" content="Sumwarden went live on December 14.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sumwarden is live: a daily Excel puzzle for job tests | Chip Sineath">
+<meta property="og:description" content="Sumwarden went live on December 14.">
+<meta property="og:site_name" content="DeLeon Systems">
+<title>Sumwarden is live: a daily Excel puzzle for job tests | Chip Sineath</title>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:image" content="https://deleonsystems.com/assets/chip-sineath-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chip Sineath, enterprise technology operations • DeLeon Systems engineering portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://deleonsystems.com/blog/sumwarden-is-live-a-daily-excel-puzzle-for-job-tests/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap navrow"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#field-notes">Field notes</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a class="navcontact" href="/#contact">Contact</a></nav></div></header>
+<main id="main" class="article wrap">
+    <a class="back" href="/blog/">Back to blog</a>
+    <p class="over">Blog · <time datetime="2026-12-17">December 17, 2026</time></p>
+    <h1>Sumwarden is live: a daily Excel puzzle for job tests</h1>
+    <div class="bodycopy">
+      <p>Sumwarden went live on December 14. It's one of the first things I've put out under DeLeon Systems, and I want to write down what it is and how the first couple of days have gone.</p>
+      <p>You can try it here: <a href="https://sumwarden.deleonsystems.com">sumwarden.deleonsystems.com</a></p>
+      <section>
+        <h2>Why Excel</h2>
+        <p>A lot of jobs come with an Excel test somewhere in the hiring process. Some are timed, some are simulations, and some just ask you to write a formula while someone watches. If you haven't touched Excel in a while, that test can cost you a job you're otherwise qualified for.</p>
+        <p>I know Excel from the operations side. Reporting, checking numbers, tracking things down when they don't add up. So a practice tool for those tests felt like a good first product to build.</p>
+      </section>
+      <section>
+        <h2>What's on it</h2>
+        <p>The main thing is a free daily puzzle. You get a small spreadsheet problem, you write the formula, and you get six tries with feedback after each one. You don't have to sign up to play.</p>
+        <p>There's also a free readiness check that tells you where you stand, and a set of <a href="https://sumwarden.deleonsystems.com/guides">guides</a> about what the different Excel tests look like and how to practice for them. The guides cover tests like Kenexa, SHL and TestGorilla, plus lookups and pivot tables.</p>
+        <p>There's a paid tier too, with more practice. But the daily puzzle is free, and that's the part I'd point anyone to first.</p>
+      </section>
+      <section>
+        <h2>A scare from the scheduled check</h2>
+        <p>On the morning of December 16, a scheduled check on Sumwarden failed. At first it looked like something was broken.</p>
+        <p>It wasn't. The check looks at the daily puzzle's data and fails if the word "answer" shows up anywhere in the puzzle data. That day's puzzle had a field called <code>answerCell</code>. That field just names the cell where you type your answer. The real answer isn't in the data.</p>
+        <p>So the check was wrong, not the site. The site's health check came back fine, and the same check had failed the same way on the two scheduled runs before this one.</p>
+        <p>It was a good reminder that a red mark on a dashboard doesn't always mean the thing is down. You still have to go look.</p>
+      </section>
+      <section>
+        <h2>What's next</h2>
+        <p>I haven't changed that check yet. Keep the daily puzzle going. And keep writing here about what breaks and what I learn from it.</p>
+        <p>If you've got an Excel test coming up, give <a href="https://sumwarden.deleonsystems.com">today's puzzle</a> a shot.</p>
+        <p><em>Next up: why I want a backup I can actually restore.</em></p>
+      </section>
+    </div>
+    <div class="artlinks"><a href="/blog/">All posts</a></div>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><div class="footlinks"><a href="/resume/">Résumé</a><a href="https://github.com/Chippa88">GitHub</a><a href="mailto:chip.sineath92@gmail.com">Email Chip</a></div></div></footer>
+</body>
+</html>
