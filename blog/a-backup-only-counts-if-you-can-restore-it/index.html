@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101819">
+<meta name="description" content="My lab backs itself up every night. Having a backup and knowing you can restore it are different things.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A backup only counts if you can restore it | Chip Sineath">
+<meta property="og:description" content="My lab backs itself up every night. Having a backup and knowing you can restore it are different things.">
+<meta property="og:site_name" content="DeLeon Systems">
+<title>A backup only counts if you can restore it | Chip Sineath</title>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:image" content="https://deleonsystems.com/assets/chip-sineath-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chip Sineath, enterprise technology operations • DeLeon Systems engineering portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://deleonsystems.com/blog/a-backup-only-counts-if-you-can-restore-it/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap navrow"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#field-notes">Field notes</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a class="navcontact" href="/#contact">Contact</a></nav></div></header>
+<main id="main" class="article wrap">
+    <a class="back" href="/blog/">Back to blog</a>
+    <p class="over">Blog · <time datetime="2026-12-18">December 18, 2026</time></p>
+    <h1>A backup only counts if you can restore it</h1>
+    <div class="bodycopy">
+      <p>My lab backs itself up every night. A check on December 16 found that the nightly run had finished, but two of the backup files were damaged. Later that morning I took fresh backups of those two machines, checked them, and restored both into spare test machines. They came back intact.</p>
+      <p>Getting them back was the part I actually cared about.</p>
+      <section>
+        <h2>Having a backup isn't the same as being able to use it</h2>
+        <p>A backup job can report success and still leave you with a file you can't restore. The job ran, the file got written, and nobody ever tried to open it. You find out the day something breaks, which is the worst day to find out.</p>
+        <p>I wrote about a related idea in one of my field notes, <a href="https://deleonsystems.com/notes/recovery-test/">What a recovery test can prove</a>. A service restarting and a recovery actually working are two different questions. The same goes for backups. "The backup ran" and "I restored from it" are two different questions.</p>
+      </section>
+      <section>
+        <h2>How I use them now</h2>
+        <p>When the lab gets patched, backups come first. I mentioned that in <a href="https://deleonsystems.com/blog/why-i-built-a-homelab-in-a-small-town/">my first post</a>. If an update goes wrong, there's a copy from before the update to go back to.</p>
+        <p>The part I still want to get better at is proving the restore. Taking the backup is automatic. Trusting it should be too, and that means testing it on a schedule instead of hoping.</p>
+      </section>
+      <section>
+        <h2>What's next on this</h2>
+        <p>The first restore test is done. I restored the fresh backups somewhere they couldn't hurt anything, and they came back the way they should. The next step is doing that on a schedule, and finding out why those two files were damaged in the first place.</p>
+        <p><em>Next up: why this blog is going daily.</em></p>
+      </section>
+    </div>
+    <div class="artlinks"><a href="/blog/">All posts</a></div>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><div class="footlinks"><a href="/resume/">Résumé</a><a href="https://github.com/Chippa88">GitHub</a><a href="mailto:chip.sineath92@gmail.com">Email Chip</a></div></div></footer>
+</body>
+</html>
