@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101819">
+<meta name="description" content="Most of the AI people use lives on someone else's computers.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Running AI models on my own hardware | Chip Sineath">
+<meta property="og:description" content="Most of the AI people use lives on someone else's computers.">
+<meta property="og:site_name" content="DeLeon Systems">
+<title>Running AI models on my own hardware | Chip Sineath</title>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:image" content="https://deleonsystems.com/assets/chip-sineath-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chip Sineath, enterprise technology operations • DeLeon Systems engineering portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://deleonsystems.com/blog/running-ai-models-on-my-own-hardware/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap navrow"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#field-notes">Field notes</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a class="navcontact" href="/#contact">Contact</a></nav></div></header>
+<main id="main" class="article wrap">
+    <a class="back" href="/blog/">Back to blog</a>
+    <p class="over">Blog · <time datetime="2026-12-20">December 20, 2026</time></p>
+    <h1>Running AI models on my own hardware</h1>
+    <div class="bodycopy">
+      <p>Most of the AI people use lives on someone else's computers. You type something in, it goes off to a company's servers, and an answer comes back. That's fine for a lot of things. But some of what I work with, I want to keep at home.</p>
+      <p>So part of my homelab is about running AI models myself.</p>
+      <section>
+        <h2>The model archive</h2>
+        <p>I keep an archive of open-source AI models on a 5TB drive. They're models anyone can download and run, and having them saved locally means I don't have to go find them again later. It also means I have my own copies on hand.</p>
+      </section>
+      <section>
+        <h2>A small model on an older graphics card</h2>
+        <p>The machine doing the work right now is my desktop, which has a GTX 1080 Ti with 11GB of video memory. That's not a new card, but it's enough to run smaller models.</p>
+        <p>I set up a model server on it that loads a 9-billion-parameter model from the archive. It starts on its own when I log on, and it only listens on my private network, so it isn't open to the internet. On December 16 it was up and running.</p>
+        <p>A 9B model isn't going to beat the big hosted models. It doesn't need to. For routine jobs, a smaller model that runs at home is good enough, and it doesn't cost anything per request.</p>
+      </section>
+      <section>
+        <h2>A local agent</h2>
+        <p>I also set up Hermes Agent, an open-source agent, in its own virtual machine on my homelab server. The idea is that it can use the model on my desktop's graphics card when that PC is on.</p>
+        <p>On December 16 it got a simple test: reply with the single word "ready." It answered "ready." That's a small test, but it shows the agent is up and responding.</p>
+      </section>
+      <section>
+        <h2>Why bother</h2>
+        <p>Two reasons. One is privacy. Some information, like personal notes and data I'm collecting, I'd rather keep on machines I own. The other is cost. If routine work can run on hardware I already have, that's less I have to pay for.</p>
+        <p>It's early. Right now this is a model server, an archive, and an agent that passed its first small test. I'll post here as it grows.</p>
+        <p><em>Next up: how I approve the work my AI agents do.</em></p>
+      </section>
+    </div>
+    <div class="artlinks"><a href="/blog/">All posts</a></div>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><div class="footlinks"><a href="/resume/">Résumé</a><a href="https://github.com/Chippa88">GitHub</a><a href="mailto:chip.sineath92@gmail.com">Email Chip</a></div></div></footer>
+</body>
+</html>
