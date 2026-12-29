@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101819">
+<meta name="description" content="The whole business has a cash budget of under $100 right now. That's a choice. I want every dollar to have a reason, and I want the product to prove itself before I spend on it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Building lean on a budget under $100 | Chip Sineath">
+<meta property="og:description" content="The whole business has a cash budget of under $100 right now. That's a choice. I want every dollar to have a reason, and I want the product to prove itself before I spend on it.">
+<meta property="og:site_name" content="DeLeon Systems">
+<title>Building lean on a budget under $100 | Chip Sineath</title>
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:image" content="https://deleonsystems.com/assets/chip-sineath-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chip Sineath, enterprise technology operations • DeLeon Systems engineering portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://deleonsystems.com/blog/building-lean-on-a-budget-under-100/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap navrow"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><nav aria-label="Main navigation"><a href="/#work">Work</a><a href="/#field-notes">Field notes</a><a href="/blog/">Blog</a><a href="/resume/">Résumé</a><a class="navcontact" href="/#contact">Contact</a></nav></div></header>
+<main id="main" class="article wrap">
+    <a class="back" href="/blog/">Back to blog</a>
+    <p class="over">Blog · <time datetime="2026-12-29">December 29, 2026</time></p>
+    <h1>Building lean on a budget under $100</h1>
+    <div class="bodycopy">
+      <p>The whole business has a cash budget of under $100 right now. That's a choice. I want every dollar to have a reason, and I want the product to prove itself before I spend on it.</p>
+      <p>Here's how the build has gone so far, including the parts that weren't good enough.</p>
+      <section>
+        <h2>The first prototype</h2>
+        <p>The first version of BillRound ran on my own machine. It could take a shop's reports, find the slipped money, and show it on a screen sized for a phone. The math on the clean demo data was right.</p>
+        <p>Then I had it audited, and the audit was humbling.</p>
+        <ul>
+          <li><strong>No login.</strong> Anyone who could reach it could see any shop's numbers.</li>
+          <li><strong>Shops weren't really separated.</strong> Two shops that both used job numbers like "1001" could overwrite each other's jobs.</li>
+          <li><strong>Messy reports gave wrong answers quietly.</strong> Real exports from accounting and scheduling apps often have a few title lines at the top, or a TOTAL row at the bottom. Some list hours as "7:00" instead of "7.0". On several of those, the prototype reported $0 found, or double, and still said everything was fine.</li>
+        </ul>
+        <p>For a product that promises exact dollars, quietly wrong is the worst kind of wrong.</p>
+      </section>
+      <section>
+        <h2>The next version</h2>
+        <p>The next version is a web app built to be put online. It adds:</p>
+        <ul>
+          <li><strong>A login link.</strong> The owner types his email, gets a one-tap sign-in link, and taps it. No password to forget.</li>
+          <li><strong>Each shop sees only its own data.</strong> The database setup keeps every shop's records tied to that shop, and job numbers from different shops can't collide.</li>
+          <li><strong>Better handling of messy reports.</strong> Title lines get skipped, TOTAL rows don't get counted as jobs, hours like "7:00" are read correctly, and Excel files work too. If the columns can't be recognized, it asks instead of guessing.</li>
+        </ul>
+        <p>Its 9 tests pass, and it builds cleanly. I ran both checks again on December 19.</p>
+      </section>
+      <section>
+        <h2>Where it stands now</h2>
+        <p>The web app is online at app.billround.com. No real shop has used it. And the per-shop separation is written into the setup, but it still needs to be tested with real accounts before I trust it.</p>
+      </section>
+      <section>
+        <h2>What it costs to go live</h2>
+        <p>From the prices I checked:</p>
+        <ul>
+          <li><strong>billround.com:</strong> about $11 to $12 a year. Registered on December 20, under $15.</li>
+          <li><strong>Hosting:</strong> free tiers exist to start. Paid plans are a few dollars a month if needed.</li>
+          <li><strong>Database:</strong> free tiers exist, with limits worth reading first.</li>
+          <li><strong>Email:</strong> the business email I already have can cover the first few pilots.</li>
+        </ul>
+        <p>So day one can be close to $0, and the domain fits well inside the $100 budget.</p>
+      </section>
+      <section>
+        <h2>Why privacy comes first</h2>
+        <p>Owners are protective of their numbers, and they should be. Their pricing, customer list, and job costs are their business.</p>
+        <p>So my rule is simple: no real shop's data goes online until the login works, each shop can only see its own data, the data is stored somewhere that survives a restart, and the privacy and terms pages have been reviewed. A demo with example data is fine before that. A real shop's books are not.</p>
+        <p>Going lean is easy. Going lean and keeping someone's numbers safe takes more care, and that's the part I'm not skipping.</p>
+        <p><em>Next up: the hardest part isn't the code.</em></p>
+      </section>
+    </div>
+    <div class="artlinks"><a href="/blog/">All posts</a></div>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="/" aria-label="DeLeon Systems home"><span class="sig" aria-hidden="true"><i></i><i></i><i></i></span>DeLeon Systems</a><div class="footlinks"><a href="/resume/">Résumé</a><a href="https://github.com/Chippa88">GitHub</a><a href="mailto:chip.sineath92@gmail.com">Email Chip</a></div></div></footer>
+</body>
+</html>
