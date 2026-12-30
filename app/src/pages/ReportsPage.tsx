@@ -39,9 +39,9 @@ export function ReportsPage() {
 
   const reports = useMemo<ReportDefinition[]>(() => {
     const opps = bundle.data?.opportunities ?? [];
-    const renewals = opps.filter((o) => o.eventType === 'contract_expiration' && !o.isDemonstration);
-    const funding = opps.filter((o) => o.eventType === 'funding_opportunity' && !o.isDemonstration);
-    const expansions = opps.filter((o) => o.eventType === 'facility_expansion');
+    const renewals = opps.filter((o) => o.eventType === 'contract_expiration' && !o.isDemonstration && !o.tags.includes('Regional watch'));
+    const funding = opps.filter((o) => o.eventType === 'funding_opportunity' && !o.isDemonstration && !o.tags.includes('Regional watch'));
+    const expansions = opps.filter((o) => o.eventType === 'facility_expansion' && !o.isDemonstration);
     const runs = benchmarks.data?.runs ?? [];
 
     // 1. Contract Renewal Pipeline Brief
@@ -170,39 +170,18 @@ export function ReportsPage() {
         ],
       },
       {
-        slug: 'demonstration-regional-expansion-brief',
-        title: 'Demonstration Brief: Regional Industrial Expansion Signal Format',
+        slug: 'oklahoma-expansion-brief',
+        title: 'Oklahoma manufacturing expansions',
         category: 'Expansion Watch',
-        status: 'demonstration',
+        status: 'verified',
         publishedDate: '2026-12-30',
-        summary:
-          'Illustrative report structure demonstrating how municipal building permits, utility upgrades and inferred site-expansion signals are summarized once regional permit connectors are enabled.',
-        methodology:
-          'DEMONSTRATION REPORT: Built solely from synthetic fixtures in data/feeds/expansion-watch-demo.json using reserved example.com URLs. Represents zero real companies or active capital projects.',
-        metrics: [
-          { label: 'Fixture records', value: formatInt(expansions.length) },
-          {
-            label: 'Confirmed schema',
-            value: formatInt(expansions.filter((e) => e.classification === 'confirmed_event').length),
-          },
-          {
-            label: 'Inferred schema',
-            value: formatInt(expansions.filter((e) => e.classification === 'inferred_opportunity').length),
-          },
-          { label: 'Data status', value: 'Demonstration only' },
-        ],
-        tableTitle: 'Demonstration fixture breakdown',
-        tableHeaders: ['Fixture', 'Location', 'Classification', 'Illustrative scope'],
-        tableRows: expansions.map((e) => [
-          e.title.replace(/^Demonstration:\s*/i, ''),
-          `${e.location.city ?? ''}, ${e.location.region}`,
-          e.classification === 'confirmed_event' ? 'Confirmed event (demo)' : 'Inferred opportunity (demo)',
-          SECTOR_LABELS[e.industry.sector],
-        ]),
-        takeaways: [
-          'This brief demonstrates the print-ready structure used for client sector reports without fabricating real commercial activity.',
-          'Live municipal permit and county planning connectors can be commissioned per jurisdiction on Team Intelligence and Enterprise plans.',
-        ],
+        summary: 'Three sites for IT providers to research. These are project announcements, not open bids.',
+        methodology: 'Company and state announcements reviewed December 30. Open Expansion Watch for original sources.',
+        metrics: [{ label: 'Sites', value: formatInt(expansions.length) }],
+        tableTitle: 'Announced investments',
+        tableHeaders: ['Company', 'City', 'Announcement'],
+        tableRows: expansions.map(e => [e.organization.name, e.location.city ?? '', e.opportunity.summary]),
+        takeaways: expansions.map(e => e.organization.name + ' — ' + e.opportunity.rationale),
       },
     ];
   }, [bundle.data, benchmarks.data]);

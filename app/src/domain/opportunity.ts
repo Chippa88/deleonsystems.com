@@ -22,8 +22,8 @@ export const EVENT_TYPES = [
 export type EventType = (typeof EVENT_TYPES)[number];
 
 export const EVENT_TYPE_LABELS: Record<EventType, string> = {
-  contract_expiration: 'Contract renewal',
-  bid_solicitation: 'Open bid',
+  contract_expiration: 'Contract end',
+  bid_solicitation: 'Bid notice',
   facility_expansion: 'Expansion',
   funding_opportunity: 'Funding',
 };
@@ -52,7 +52,7 @@ export const VERIFICATION_LABELS: Record<VerificationStatus, string> = {
 
 export const DEADLINE_KINDS = [
   'contract_end',
-  'response_due',
+  'response_due', 'bid_opening',
   'application_close',
   'estimated',
   'none',
@@ -61,6 +61,7 @@ export type DeadlineKind = (typeof DEADLINE_KINDS)[number];
 export const DEADLINE_LABELS: Record<DeadlineKind, string> = {
   contract_end: 'Current period ends',
   response_due: 'Responses due',
+  bid_opening: 'Bid opening · 1:30 p.m. Central',
   application_close: 'Applications close',
   estimated: 'Estimated date',
   none: 'No published deadline',
@@ -141,6 +142,8 @@ export const OpportunitySchema = z
       naics: z.string().regex(/^\d{2,6}$/).nullable().optional(),
     }),
     eventType: z.enum(EVENT_TYPES),
+    reviewBy: isoDate.optional(),
+    amendment: z.object({previousDate: isoDate, invitation: z.url({protocol:/^https$/}), index: z.url({protocol:/^https$/})}).optional(),
     discoveredAt: isoDateTime,
     deadline: z.object({
       date: isoDate.nullable(),

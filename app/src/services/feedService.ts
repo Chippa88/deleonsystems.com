@@ -81,7 +81,9 @@ export async function loadIntelligenceBundle(baseUrl = CONFIG.dataBaseUrl): Prom
       feeds.push(res.value);
       allIssues.push(...res.value.issues);
       for (const o of res.value.records) {
-        if (!byId.has(o.id)) byId.set(o.id, o);
+        const recheck = o.reviewBy && Date.now() >= Date.parse(o.reviewBy + 'T00:00:00-06:00');
+        if (!byId.has(o.id)) byId.set(o.id, recheck
+          ? { ...o, verification: { ...o.verification, status: 'needs_review' } } : o);
       }
     } else {
       failedFeeds.push({ feed: entry.feed, error: res.reason instanceof Error ? res.reason.message : String(res.reason) });

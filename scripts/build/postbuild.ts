@@ -199,3 +199,7 @@ function main() {
 }
 
 main();
+
+// Retain the pre-launch homepage and existing section links.
+mkdirSync(join(DIST, 'portfolio'), { recursive: true });
+writeFileSync(join(DIST, 'portfolio/index.html'), readFileSync(join(ROOT, 'index.html'), 'utf8').replaceAll('href="/#', 'href="/portfolio/#'));

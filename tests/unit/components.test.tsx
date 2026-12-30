@@ -80,10 +80,12 @@ describe('OpportunityExplorerView component', () => {
     wrap(<OpportunityExplorerView records={RECORDS} />);
 
     expect(screen.getByText(/Tinker Air Force Base Chiller Plant Support/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Bentonville Warehouse Expansion/i)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'All records' }));
     expect(screen.getByText(/Bentonville Warehouse Expansion/i)).toBeInTheDocument();
 
     // Hide demonstration data
-    await user.click(screen.getByRole('button', { name: 'Verified only' }));
+    await user.click(screen.getByRole('button', { name: 'Hide demos' }));
     expect(screen.queryByText(/Bentonville Warehouse Expansion/i)).not.toBeInTheDocument();
     expect(screen.getByText(/Tinker Air Force Base Chiller Plant Support/i)).toBeInTheDocument();
 

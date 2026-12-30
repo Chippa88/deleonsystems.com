@@ -49,7 +49,8 @@ export default defineConfig({
   build: {
     outDir: resolve(REPO_ROOT, 'dist'),
     emptyOutDir: true,
-    sourcemap: true,
+    sourcemap: false,
+    assetsInlineLimit: 100000,
     rollupOptions: {
       output: {
         manualChunks: {

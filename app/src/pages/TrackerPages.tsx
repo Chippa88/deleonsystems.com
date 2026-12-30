@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Link } from 'react-router';
 import { useIntelligenceBundle, usePageMeta } from '../hooks/useIntelligence';
 import { OpportunityExplorerView } from '../components/OpportunityExplorerView';
-import { DemonstrationBanner, ErrorPanel, LoadingPanel } from '../components/StatePanels';
+import { ErrorPanel, LoadingPanel } from '../components/StatePanels';
 import { formatInt, formatMonth, formatUsd } from '../domain/format';
 
 export function ContractRenewalsPage() {
@@ -43,12 +43,10 @@ export function ContractRenewalsPage() {
       <header className="page-header">
         <div className="page-header-row">
           <div>
-            <span className="eyebrow">USAspending.gov · Confirmed award end dates</span>
+            <span className="eyebrow">Federal and state agreements</span>
             <h1>Government Contract Renewal Tracker</h1>
             <p className="page-lede">
-              Verified federal contract awards (≥ \$1M obligated) whose current period of performance ends within 365
-              days across OK, AR, KS and MO. Period-of-performance end dates are confirmed public facts; whether an
-              agency recompetes or extends must be confirmed on SAM.gov.
+              Follow federal award periods and Oklahoma state agreements. An end date alone does not establish a new solicitation.
             </p>
           </div>
           <Link to="/map" className="btn btn-sm">
@@ -67,7 +65,7 @@ export function ContractRenewalsPage() {
             <div className="kpi-card">
               <span className="kpi-label">Expiring awards tracked</span>
               <span className="kpi-value teal">{formatInt(renewals.length)}</span>
-              <span className="kpi-sub">100% verified USAspending.gov records</span>
+              <span className="kpi-sub">USAspending.gov and Oklahoma agreements</span>
             </div>
             <div className="kpi-card">
               <span className="kpi-label">Obligated contract value</span>
@@ -77,12 +75,12 @@ export function ContractRenewalsPage() {
             <div className="kpi-card">
               <span className="kpi-label">Awarding sub-agencies</span>
               <span className="kpi-value">{formatInt(summary.agencyCount)}</span>
-              <span className="kpi-sub">Distinct federal buying offices</span>
+              <span className="kpi-sub">Distinct agencies</span>
             </div>
             <div className="kpi-card">
               <span className="kpi-label">Next expiration</span>
               <span className="kpi-value" style={{ fontSize: '1.2rem', paddingTop: '0.25rem' }}>
-                {renewals[0]?.deadline.date ?? '—'}
+                {renewals.map(r => r.deadline.date).filter(d => d && d >= new Date().toISOString().slice(0,10)).sort()[0] ?? '—'}
               </span>
               <span className="kpi-sub">Soonest period end date</span>
             </div>
@@ -150,12 +148,10 @@ export function FundingPage() {
       <header className="page-header">
         <div className="page-header-row">
           <div>
-            <span className="eyebrow">Grants.gov · Small business &amp; for-profit eligible</span>
+            <span className="eyebrow">Federal grants and state incentives</span>
             <h1>Business Funding Discovery</h1>
             <p className="page-lede">
-              Posted federal funding notices where small businesses (code 23) or for-profit organizations (code 22) are
-              listed as eligible applicants. Review full eligibility, cost-share and SAM.gov UEI requirements on
-              Grants.gov before preparing an application.
+              Check the published window, eligibility and cost sharing requirements for each federal notice or state incentive.
             </p>
           </div>
         </div>
@@ -169,9 +165,9 @@ export function FundingPage() {
         <div className="stack-lg">
           <div className="kpi-strip">
             <div className="kpi-card">
-              <span className="kpi-label">Open funding notices</span>
+              <span className="kpi-label">Funding notices</span>
               <span className="kpi-value teal">{formatInt(funding.length)}</span>
-              <span className="kpi-sub">Posted on Grants.gov at retrieval</span>
+              <span className="kpi-sub">Check source for application windows</span>
             </div>
             <div className="kpi-card">
               <span className="kpi-label">With published close date</span>
@@ -214,11 +210,7 @@ export function BidWatchPage() {
   });
 
   const bundle = useIntelligenceBundle();
-  const bids = useMemo(
-    () => (bundle.data?.opportunities ?? []).filter((o) => o.eventType === 'bid_solicitation'),
-    [bundle.data],
-  );
-  const hasDemo = bids.some((b) => b.isDemonstration);
+
 
   return (
     <div className="container">
@@ -238,12 +230,7 @@ export function BidWatchPage() {
         </div>
       </header>
 
-      {hasDemo && (
-        <DemonstrationBanner
-          moduleName="Bid Watch"
-          connectorHint="A production SAM.gov v2 ingestion script (scripts/ingest/sam-gov.ts) is included in this repository; add a free SAM_API_KEY secret in GitHub Actions to populate live federal solicitations automatically."
-        />
-      )}
+
 
       {bundle.isLoading ? (
         <LoadingPanel label="Loading Bid Watch feed…" />
@@ -269,11 +256,7 @@ export function ExpansionWatchPage() {
   });
 
   const bundle = useIntelligenceBundle();
-  const expansions = useMemo(
-    () => (bundle.data?.opportunities ?? []).filter((o) => o.eventType === 'facility_expansion'),
-    [bundle.data],
-  );
-  const hasDemo = expansions.some((e) => e.isDemonstration);
+
 
   return (
     <div className="container">
@@ -294,12 +277,7 @@ export function ExpansionWatchPage() {
         </div>
       </header>
 
-      {hasDemo && (
-        <DemonstrationBanner
-          moduleName="Expansion Watch"
-          connectorHint="Municipal building-permit portals and county planning dockets vary by jurisdiction and are onboarded via custom ingestion adapters (see docs/DATA_INGESTION.md)."
-        />
-      )}
+
 
       {bundle.isLoading ? (
         <LoadingPanel label="Loading Expansion Watch feed…" />

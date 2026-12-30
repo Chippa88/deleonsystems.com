@@ -24,8 +24,8 @@ export function HomePage() {
     const demo = opps.filter((o) => o.isDemonstration);
     const renewals = opps.filter((o) => o.eventType === 'contract_expiration');
     const funding = opps.filter((o) => o.eventType === 'funding_opportunity');
-    const bids = opps.filter((o) => o.eventType === 'bid_solicitation');
-    const expansions = opps.filter((o) => o.eventType === 'facility_expansion');
+    const bids = verified.filter((o) => o.eventType === 'bid_solicitation');
+    const expansions = verified.filter((o) => o.eventType === 'facility_expansion');
     const renewalValue = renewals.reduce((s, o) => s + (o.opportunity.estimatedValueUsd ?? 0), 0);
     const states = new Set(verified.filter((o) => o.location.region !== 'US').map((o) => o.location.region));
     return {
@@ -115,23 +115,23 @@ export function HomePage() {
           <>
             <div className="kpi-strip">
               <div className="kpi-card">
-                <span className="kpi-label">Verified public records</span>
+                <span className="kpi-label">Verified public records at collection</span>
                 <span className="kpi-value teal">{formatInt(stats.verifiedCount)}</span>
                 <span className="kpi-sub">
-                  USAspending.gov &amp; Grants.gov · {formatInt(stats.demoCount)} labeled demo fixtures
+                  Federal and regional records · demos excluded
                 </span>
               </div>
               <div className="kpi-card">
-                <span className="kpi-label">Expiring federal awards</span>
+                <span className="kpi-label">Contract end dates</span>
                 <span className="kpi-value">{formatInt(stats.renewalsCount)}</span>
                 <span className="kpi-sub">
                   {stats.statesCovered.join(', ')} · {formatUsd(stats.renewalValue, true)} obligated
                 </span>
               </div>
               <div className="kpi-card">
-                <span className="kpi-label">Business funding open</span>
+                <span className="kpi-label">Funding notices</span>
                 <span className="kpi-value">{formatInt(stats.fundingCount)}</span>
-                <span className="kpi-sub">Small-business &amp; for-profit eligible grants</span>
+                <span className="kpi-sub">Federal programs and state incentives</span>
               </div>
               <div className="kpi-card">
                 <span className="kpi-label">Last feed manifest</span>
@@ -168,7 +168,7 @@ export function HomePage() {
         <div className="grid grid-3">
           <article className="panel stack-sm">
             <div className="row-between">
-              <span className="badge badge-verified">Verified · USAspending</span>
+              <span className="badge badge-verified">Federal and state</span>
               <span className="mono dim">{formatInt(stats.renewalsCount)} records</span>
             </div>
             <h3 style={{ fontSize: '1.1rem' }}>Government Contract Renewals</h3>
@@ -185,13 +185,13 @@ export function HomePage() {
 
           <article className="panel stack-sm">
             <div className="row-between">
-              <span className="badge badge-verified">Verified · Grants.gov</span>
+              <span className="badge badge-verified">Grants and incentives</span>
               <span className="mono dim">{formatInt(stats.fundingCount)} records</span>
             </div>
             <h3 style={{ fontSize: '1.1rem' }}>Business Funding Discovery</h3>
             <p className="muted" style={{ fontSize: '0.88rem' }}>
-              Posted federal grant and cooperative-agreement solicitations listing small businesses or for-profit
-              organizations as eligible applicants.
+              Federal and state funding notices for small businesses and other eligible
+              organizations.
             </p>
             <div style={{ marginTop: 'auto', paddingTop: '0.5rem' }}>
               <Link to="/funding" className="btn btn-sm">
@@ -202,13 +202,12 @@ export function HomePage() {
 
           <article className="panel stack-sm">
             <div className="row-between">
-              <span className="badge badge-demo">Demo + SAM.gov ready</span>
+              <span className="badge badge-verified">Missouri bids</span>
               <span className="mono dim">{formatInt(stats.bidsCount)} records</span>
             </div>
             <h3 style={{ fontSize: '1.1rem' }}>Bid Watch</h3>
             <p className="muted" style={{ fontSize: '0.88rem' }}>
-              Open RFP, IFB and RFQ solicitation monitor with deadline urgency tracking and a ready SAM.gov v2
-              ingestion connector (`SAM_API_KEY` via CI).
+              Check bid openings against state invitations and amendments. Compare original dates with revised deadlines.
             </p>
             <div style={{ marginTop: 'auto', paddingTop: '0.5rem' }}>
               <Link to="/bid-watch" className="btn btn-sm">
@@ -219,13 +218,12 @@ export function HomePage() {
 
           <article className="panel stack-sm">
             <div className="row-between">
-              <span className="badge badge-demo">Demonstration schema</span>
+              <span className="badge badge-verified">Oklahoma projects</span>
               <span className="mono dim">{formatInt(stats.expansionsCount)} records</span>
             </div>
             <h3 style={{ fontSize: '1.1rem' }}>Expansion Watch</h3>
             <p className="muted" style={{ fontSize: '0.88rem' }}>
-              Tracks industrial permits, utility upgrades and zoning filings while distinguishing confirmed public
-              filings from inferred expansion leads.
+              See which facilities are expanding, what the company has announced and what to ask before pursuing work.
             </p>
             <div style={{ marginTop: 'auto', paddingTop: '0.5rem' }}>
               <Link to="/expansion-watch" className="btn btn-sm">

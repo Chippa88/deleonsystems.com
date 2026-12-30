@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T10:59:10.423Z",
+  "generatedAt": "2026-12-30T12:30:00Z",
   "feeds": [
     {
       "feed": "bid-watch-demo",
@@ -49,6 +49,21 @@
         "facility_expansion"
       ],
       "sha256": "135f9cea6cf03a0f10d9abb7b47652957bd83db77740f55ccf55118e67fc9845"
+    },
+    {
+      "feed": "regional-watch",
+      "title": "Missouri and Oklahoma watchlist",
+      "path": "feeds/regional-watch.json",
+      "recordCount": 12,
+      "generatedAt": "2026-12-30T12:30:00Z",
+      "isDemonstration": false,
+      "eventTypes": [
+        "bid_solicitation",
+        "contract_expiration",
+        "facility_expansion",
+        "funding_opportunity"
+      ],
+      "sha256": "f78baed565c6f99000aabb1acdc60bdaa09905a13ff21f6049c40785ce3dff1d"
     }
   ]
 }

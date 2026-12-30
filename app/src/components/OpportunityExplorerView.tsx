@@ -50,7 +50,7 @@ export function OpportunityExplorerView({
   records,
   lockedEventType,
   exportPrefix = 'deleon-opportunities',
-  initialDemoMode = 'include',
+  initialDemoMode = 'exclude',
 }: Props) {
   const [searchParams, setSearchParams] = useSearchParams();
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -163,7 +163,7 @@ export function OpportunityExplorerView({
             {(
               [
                 ['include', 'All records'],
-                ['exclude', 'Verified only'],
+                ['exclude', 'Hide demos'],
                 ['only', 'Demo only'],
               ] as [DemoMode, string][]
             ).map(([mode, label]) => (

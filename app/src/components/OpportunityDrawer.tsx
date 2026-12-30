@@ -194,6 +194,14 @@ export function OpportunityDrawer({ opportunity, onClose, saved, onToggleSave }:
         </section>
 
         <section className="stack-sm">
+          {opportunity.amendment && <div className="notice">
+            <strong>Bid opening changed from {formatDate(opportunity.amendment.previousDate)} to {formatDate(opportunity.deadline.date)}</strong>
+            <div className="row-wrap">
+              <a href={opportunity.amendment.invitation} target="_blank" rel="noopener noreferrer">Original invitation</a>
+              <a href={opportunity.source.url} target="_blank" rel="noopener noreferrer">Latest checked amendment</a>
+              <a href={opportunity.amendment.index} target="_blank" rel="noopener noreferrer">Check state index</a>
+            </div>
+          </div>}
           <h3 style={{ fontSize: '0.95rem' }}>Analytical basis &amp; caveats</h3>
           <p className="muted" style={{ fontSize: '0.88rem' }}>
             {opportunity.opportunity.rationale}

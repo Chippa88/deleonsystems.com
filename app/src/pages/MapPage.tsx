@@ -31,7 +31,7 @@ export function MapPage() {
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
   const [eventType, setEventType] = useState<EventType | 'all'>('all');
   const [sector, setSector] = useState<Sector | 'all'>('all');
-  const [verifiedOnly, setVerifiedOnly] = useState(false);
+  const [verifiedOnly, setVerifiedOnly] = useState(true);
   const [inspected, setInspected] = useState<Opportunity | null>(null);
 
   const mapRecords = useMemo(() => {
