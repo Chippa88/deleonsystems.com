@@ -1,0 +1,243 @@
+{
+  "generatedAt": "2026-12-30T10:57:58.255Z",
+  "counts": {
+    "blog": 14,
+    "work": 5,
+    "notes": 2,
+    "research": 2
+  },
+  "publications": [
+    {
+      "slug": "civic-pdf-refinery-bench-gb10",
+      "url": "https://github.com/Chippa88/deleonsystems.com/tree/civic-pdf-refinery-bench/civic-pdf-refinery-bench",
+      "kind": "research_study",
+      "category": "GPU Inference Benchmark",
+      "title": "Civic PDF Refinery Bench: Measured NVIDIA GB10 Decode Throughput (Basalt v0.12.0 + Qwen4-35B-A3B-NVFP4)",
+      "date": "2026-12-29",
+      "summary": "48 sanitized lane observations across 16- and 32-request concurrency settings on rented Lium NVIDIA GB10 hardware, with reproducible Python audit script and synthetic PDF amendment evaluator.",
+      "readMinutes": 6,
+      "external": true
+    },
+    {
+      "slug": "civic-pdf-refinery-90-day-study",
+      "url": "https://github.com/Chippa88/deleonsystems.com/blob/civic-pdf-refinery-bench/civic-pdf-refinery-bench/STUDY.md",
+      "kind": "research_study",
+      "category": "Evaluation Protocol",
+      "title": "Proposed 90-Day Evaluation Study: Page-Supported Civic Bid Extraction Cost & Accuracy per Rental Dollar",
+      "date": "2026-12-30",
+      "summary": "Experimental protocol comparing direct inference vs read-only agent workflows across GB10, RTX 5090 and RTX 5060 Ti hardware with strict deadline-regression gates.",
+      "readMinutes": 5,
+      "external": true
+    },
+    {
+      "slug": "building-lean-on-a-budget-under-100",
+      "url": "/blog/building-lean-on-a-budget-under-100/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Building lean on a budget under $100",
+      "date": "2026-12-29",
+      "summary": "The whole business has a cash budget of under $100 right now. That's a choice. I want every dollar to have a reason, and I want the product to prove itself before I spend on it.",
+      "readMinutes": 3
+    },
+    {
+      "slug": "owners-dont-want-another-dashboard",
+      "url": "/blog/owners-dont-want-another-dashboard/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Owners don't want another dashboard",
+      "date": "2026-12-28",
+      "summary": "I build dashboards. Power BI is a big part of my day job, and I like a good chart as much as anyone.",
+      "readMinutes": 3
+    },
+    {
+      "slug": "how-a-5-minute-name-check-saved-me-from-a-bad-brand",
+      "url": "/blog/how-a-5-minute-name-check-saved-me-from-a-bad-brand/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "How a 5-minute name check saved me from a bad brand",
+      "date": "2026-12-27",
+      "summary": "For a while, the working name for this project was JobTally. It sounded right. Short, plain, trade-flavored. I was close to buying the domain.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "the-facebook-not-arch-linux-rule",
+      "url": "/blog/the-facebook-not-arch-linux-rule/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "The \"Facebook, not Arch Linux\" rule",
+      "date": "2026-12-26",
+      "summary": "Before I make a single call to a shop owner, I set a rule for every word an owner will read or hear: It has to be as easy as using Facebook, not like booting up Arch Linux.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "why-boring-demand-beats-hype",
+      "url": "/blog/why-boring-demand-beats-hype/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Why boring demand beats hype",
+      "date": "2026-12-25",
+      "summary": "When I started looking at what to build, I kept coming back to one idea: look for demand that is boring, steady, and already there. Furnaces quit in January. Water heaters leak on a Sunday. Breakers trip. None of that depends on trends.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "why-im-going-all-in-on-billround-and-the-bar-im-holding-it-to",
+      "url": "/blog/why-im-going-all-in-on-billround-and-the-bar-im-holding-it-to/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Why I'm going all-in on BillRound, and the bar I'm holding it to",
+      "date": "2026-12-24",
+      "summary": "Starting with this post, most of what I write here is going to be about one project: BillRound. I want to say up front what it is, where it actually stands, and why I'm holding it to a higher bar than anything I've built so far.",
+      "readMinutes": 4
+    },
+    {
+      "slug": "a-game-idea-ive-been-sitting-on",
+      "url": "/blog/a-game-idea-ive-been-sitting-on/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "A game idea I've been sitting on",
+      "date": "2026-12-23",
+      "summary": "Most of this blog so far is about the homelab and the things I'm building for DeLeon Systems.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "an-old-touchscreen-and-the-dashboard-i-want-on-it",
+      "url": "/blog/an-old-touchscreen-and-the-dashboard-i-want-on-it/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "An old touchscreen, and the dashboard I want on it",
+      "date": "2026-12-22",
+      "summary": "There's an old HP touchscreen all-in-one in my house that was headed for a closet.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "learning-jira-by-running-my-own-approval-board",
+      "url": "/blog/learning-jira-by-running-my-own-approval-board/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Learning Jira by running my own approval board",
+      "date": "2026-12-21",
+      "summary": "I'm learning Jira by using it for real work. I run a small team of AI agents.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "running-ai-models-on-my-own-hardware",
+      "url": "/blog/running-ai-models-on-my-own-hardware/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Running AI models on my own hardware",
+      "date": "2026-12-20",
+      "summary": "Most of the AI people use lives on someone else's computers.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "this-blog-is-going-daily",
+      "url": "/blog/this-blog-is-going-daily/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "This blog is going daily",
+      "date": "2026-12-19",
+      "summary": "The first post on this blog went up on December 16. The plan at the time was about one post a week.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "a-backup-only-counts-if-you-can-restore-it",
+      "url": "/blog/a-backup-only-counts-if-you-can-restore-it/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "A backup only counts if you can restore it",
+      "date": "2026-12-18",
+      "summary": "My lab backs itself up every night. Having a backup and knowing you can restore it are different things.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "sumwarden-is-live-a-daily-excel-puzzle-for-job-tests",
+      "url": "/blog/sumwarden-is-live-a-daily-excel-puzzle-for-job-tests/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Sumwarden is live: a daily Excel puzzle for job tests",
+      "date": "2026-12-17",
+      "summary": "Sumwarden went live on December 14.",
+      "readMinutes": 2
+    },
+    {
+      "slug": "why-i-built-a-homelab-in-a-small-town",
+      "url": "/blog/why-i-built-a-homelab-in-a-small-town/",
+      "kind": "blog",
+      "category": "Engineering & Product Journal",
+      "title": "Why I built a homelab in a small town",
+      "date": "2026-12-16",
+      "summary": "This is the first post on this blog. I want to explain why I built a homelab, what is running on it now, and what I hope to get out of it.",
+      "readMinutes": 4
+    },
+    {
+      "slug": "recovery-test",
+      "url": "/notes/recovery-test/",
+      "kind": "field_note",
+      "category": "Infrastructure practice",
+      "title": "What a recovery test can prove",
+      "date": null,
+      "summary": "A service restart and a successful recovery check answer different questions. My lab is where I can separate them deliberately.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "shift-handoff",
+      "url": "/notes/shift-handoff/",
+      "kind": "field_note",
+      "category": "Incident coordination",
+      "title": "What the next shift needs to know",
+      "date": null,
+      "summary": "A handoff should let the next operator make the next decision. A long timeline can still leave them guessing about what is safe to do.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "batch-monitoring",
+      "url": "/work/batch-monitoring/",
+      "kind": "case_study",
+      "category": "Enterprise operations",
+      "title": "Tracing a late batch alert",
+      "date": null,
+      "summary": "A downstream warning arrived after an upstream delay was already in progress. I wanted to know when an operator could first have recognized the problem.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "membership-model",
+      "url": "/work/membership-model/",
+      "kind": "case_study",
+      "category": "Strategy and analysis",
+      "title": "Modeling a membership pilot",
+      "date": null,
+      "summary": "An independent strategic proposal and AI-assisted Excel model based on publicly available financial disclosures.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "operator-training",
+      "url": "/work/operator-training/",
+      "kind": "case_study",
+      "category": "AI-assisted systems",
+      "title": "Designing a safer way to practice recovery",
+      "date": null,
+      "summary": "An independent working prototype for structured operator practice without touching live production systems.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "recovery-signal",
+      "url": "/work/recovery-signal/",
+      "kind": "case_study",
+      "category": "Infrastructure lab",
+      "title": "Testing the recovery signal",
+      "date": null,
+      "summary": "I used a controlled interruption to test whether monitoring could detect an outage and record the return to service.",
+      "readMinutes": 1
+    },
+    {
+      "slug": "retail-turnaround",
+      "url": "/work/retail-turnaround/",
+      "kind": "case_study",
+      "category": "Business operations",
+      "title": "Measuring a retail turnaround",
+      "date": null,
+      "summary": "At Airavata Vapors, I managed staffing, replenishment and supplier relationships during a store turnaround in Summerville, South Carolina.",
+      "readMinutes": 1
+    }
+  ]
+}

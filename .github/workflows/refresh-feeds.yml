@@ -1,0 +1,49 @@
+name: Scheduled Feed Refresh (Template)
+
+# Manual dispatch by default so this branch never modifies production or pushes
+# unexpectedly. Once promoted to main, uncomment the schedule trigger below.
+on:
+  workflow_dispatch:
+    inputs:
+      states:
+        description: 'Comma-separated USPS state codes for USAspending & SAM.gov'
+        required: false
+        default: 'OK,AR,KS,MO'
+  # schedule:
+  #   - cron: '15 11 * * *' # Daily 11:15 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Ingest USAspending contract renewals
+        env:
+          RENEWAL_STATES: ${{ github.event.inputs.states || 'OK,AR,KS,MO' }}
+        run: npm run ingest:usaspending
+      - name: Ingest Grants.gov business funding
+        run: npm run ingest:grants
+      - name: Ingest SAM.gov open bids (when SAM_API_KEY secret is configured)
+        env:
+          SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
+          BID_STATES: ${{ github.event.inputs.states || 'OK,AR,KS,MO' }}
+        run: npm run ingest:sam
+      - name: Validate feeds and benchmark audits
+        run: npm run data:validate
+      - name: Commit updated feeds if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.json data/feeds/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(feeds): scheduled intelligence feed refresh"
+            git push
+          fi

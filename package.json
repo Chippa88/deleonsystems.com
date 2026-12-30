@@ -1,0 +1,55 @@
+{
+  "name": "deleonsystems-intelligence-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@tanstack/react-query": "^5.109.0",
+    "d3-geo": "^3.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.8",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^5.2.0",
+    "jsdom": "^31.3.0",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "~4.1.12"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "scripts": {
+    "dev": "vite --config app/vite.config.ts",
+    "build": "npm run data:validate && vite build --config app/vite.config.ts && tsx scripts/build/postbuild.ts",
+    "preview": "vite preview --config app/vite.config.ts --port 4173",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "ingest:usaspending": "tsx scripts/ingest/usaspending.ts",
+    "ingest:grants": "tsx scripts/ingest/grants-gov.ts",
+    "ingest:sam": "tsx scripts/ingest/sam-gov.ts",
+    "ingest:demo": "tsx scripts/ingest/demo-feeds.ts",
+    "ingest:content": "tsx scripts/ingest/extract-legacy.ts",
+    "ingest:all": "npm run ingest:usaspending && npm run ingest:grants && npm run ingest:demo && npm run ingest:content && npm run data:validate",
+    "data:validate": "tsx scripts/ingest/validate.ts"
+  }
+}
