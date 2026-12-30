@@ -1,0 +1,540 @@
+{
+  "sources": {
+    "0": {
+      "url": "https://newconcord-oh.gov/wp-content/uploads/2026/10/Addendum-01.pdf",
+      "sha256": "24834e1a9a1a94c0392893a646e9a351719ae543d359651784658cd08d12f318",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "1": {
+      "url": "https://www.pattersonca.gov/DocumentCenter/View/13996/Addendum-No-3---6B-E-St-Waterline-Replacement-9th-St-Improvements?bidId=",
+      "sha256": "d7c165d4a491c17b2a47013bb42b124c51a7691944a50bccaa95521c04fc96a1",
+      "pages": [
+        1
+      ]
+    },
+    "2": {
+      "url": "https://www.pattersonca.gov/DocumentCenter/View/13866/Addendum-No-2---6B-E-St-Waterline-Replacement-and-9th-St-Improvements?bidId=",
+      "sha256": "fdb3c4b987b440996599069c132fb5c564f137dc31e7f4026b1db7506bf40163",
+      "pages": [
+        1
+      ]
+    },
+    "5": {
+      "url": "https://eagenda.collincountytx.gov/docs/2026/CC/20260406_3194/59858_2025-340%20Addenda%20Report.pdf",
+      "sha256": "9fe1ad0981da41bbf3ef4618bc73181ac321c261cdd0f58d69d3f65376c92a88",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "7": {
+      "url": "https://cityofsthelena.gov/DocumentCenter/View/5717/Addendum-31---Oak-Avenue-Utilities-PDF?bidId=",
+      "sha256": "823024101095d362356262e53ae9eeffc54a5ddc9a43deea10b95936ca831829",
+      "pages": [
+        1
+      ]
+    },
+    "10": {
+      "url": "https://www.miamidade.gov/Apps/ISD/StratProc/ProcurementNAS/pdf_Files/MCC7360RPQC24CUACGPPH1/CGP-PH1_Addendum_No._1.pdf",
+      "sha256": "ec8eaa21fe2e5201a0dccc24e22c774dce92db9d8969cb2454ef814ba3292de9",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "11": {
+      "url": "https://www.miamidade.gov/Apps/ISD/StratProc/ProcurementNAS/pdf_Files/MCC7360RPQW220033/W220033_AddendumNo2.pdf",
+      "sha256": "ed04ae448b3c7c0b4eb52ffb2196aea524349153960c9a59c7a6c5fb7ce6badb",
+      "pages": [
+        1
+      ]
+    },
+    "12": {
+      "url": "https://www.miamidade.gov/Apps/ISD/StratProc/ProcurementNAS/pdf_Files/W230030C/W230030C_AddendumNo1.pdf",
+      "sha256": "36966614b0bcd7bdb0cfec4c94617577c650c08784aaae73d3da50a853b8229b",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "17": {
+      "url": "https://www.martinsville-va.gov/DocumentCenter/View/1105/Addendum-1---Martinsville-Doe-Run-Park-Smith-Lake-Road-and-Industrial-Park-Sewer-Improvements?bidId=",
+      "sha256": "0a5188bae19c8ea636e5ea66bcc1d5f927816853e10a4977fb420c48dc25d2b1",
+      "pages": [
+        1
+      ]
+    },
+    "21": {
+      "url": "https://www.cambridgema.gov/oldbids/documents/2229/ConstBid2229-Addendum1.pdf",
+      "sha256": "7d7d56113deec47c685298ea72325fe2bf40c2af5e13776c5f40ec02e3dd409b",
+      "pages": [
+        1
+      ]
+    },
+    "22": {
+      "url": "https://www.charlottesville.gov/DocumentCenter/View/10898",
+      "sha256": "17751d8ce56e921ee06f2bc46ff102ffabd6ea8b53cb3c31c660253af03b4609",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "26": {
+      "url": "https://www.epcountytx.gov/DocumentCenter/View/9456/08-133p4_000-PDF",
+      "sha256": "1b55b13b4a414756ee14b586acded94dd6990c8fe91368d581180f10d6fd73c7",
+      "pages": [
+        1
+      ]
+    },
+    "27": {
+      "url": "https://a856-cityrecord.nyc.gov/Search/GetFile?documentId=27369&requestId=20200327021&requestStatus=Archived&sectionId=6",
+      "sha256": "9b28c70f77281b5504df682329297dd4fc3989a273b306bc2eabee664d5426f8",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "28": {
+      "url": "https://hiepro.ehawaii.gov/resources/113821/ADD%202.pdf",
+      "sha256": "0a1672cf73831c539bc8d47356853e9edfb12c471f79f6076fb3139c95bbf330",
+      "pages": [
+        1
+      ]
+    },
+    "30": {
+      "url": "https://ogs.ny.gov/system/files/documents/2021/04/23222p06-tentativeaward.pdf",
+      "sha256": "00e82fa258ef12ca26756171ec9a37d711815829990f15cd873003b1070b73b6",
+      "pages": [
+        1
+      ]
+    },
+    "31": {
+      "url": "https://scbo.sc.gov/files/scbo/SE-310_E24-9826-JM-I_Revised.pdf",
+      "sha256": "c0aaf12b126129ee17b94a686012374053b7473bed7c7fb02449e773eccf723c",
+      "pages": [
+        1
+      ]
+    },
+    "36": {
+      "url": "https://www.cityofmobile.gov/bids_files/PR-006-25andPR-007-23_20250528Addendum4.pdf",
+      "sha256": "ef0fb19188ac9ca6cf20a360e5a466627f7eab1a6e6186c5bda63e5825b98451",
+      "pages": [
+        1
+      ]
+    },
+    "37": {
+      "url": "https://www.orangebeachal.gov/DocumentCenter/View/5937/2025-0828-Fire-Training-Center---Addendum-1?bidId=",
+      "sha256": "1b89b5c8176d1b6f560ec8284a775e64e47b5ed0424e216ffb64f75d8e38dee8",
+      "pages": [
+        1
+      ]
+    },
+    "38": {
+      "url": "https://www.wilmingtonnc.gov/files/assets/city/v/1/finance/bids/pb-bmh-1224-skyline-center-4th-floor-renovations/pb-bmh-1224-addendum-1-skyline-center-4th-floor-renovations.pdf",
+      "sha256": "afac18de1ed4a46d0a2ac6596c516895303227f7bb00b735c6275c7dc5f89941",
+      "pages": [
+        1
+      ]
+    },
+    "39": {
+      "url": "https://evp.nc.gov/_entity/annotation/b3690b94-2988-f011-b4cc-001dd8084aea/863ea987-6d3e-ed11-9daf-001dd805ec0b?t=1756857600281",
+      "sha256": "88a4318df9c8eeec1dbd3cdcb480a938cad840292cb984cc486ad6c47b489e4e",
+      "pages": [
+        1
+      ]
+    },
+    "45": {
+      "url": "https://hiepro.ehawaii.gov/resources/175753/Addendum%202%20QA%20Due%20Date%20and%20Proposal%20Due%20Date.pdf",
+      "sha256": "3ce7466cf42a0ded42c3320f8b403ea3416b45adbaa11dc89ba75864d466b17a",
+      "pages": [
+        1
+      ]
+    },
+    "48": {
+      "url": "https://www.worcesterma.gov/sites/default/files/bids/CR-8729-W7-ADDENDUM-2.pdf",
+      "sha256": "85670002d5a9f16bf05971bde45245000f9bdb627f90b11b000f834008df5c35",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "50": {
+      "url": "https://dublinohiousa.gov/alpha/wp-content/uploads/2026/01/2026-and-2027-Construction-Material-Testing-Services-RFP-Addendum-2.pdf",
+      "sha256": "7b71eeb2d64bab2013b56b7c1369704dd22e95dc2082468f17295b1297c06865",
+      "pages": [
+        1
+      ]
+    },
+    "51": {
+      "url": "https://webapp1.sanantonio.gov/RFPFiles/RCSP_6191_202606300431280.pdf",
+      "sha256": "947900f69be860f2e935cbc48c84fed27fdebd832944dd80164f0769e18a0d84",
+      "pages": [
+        1,
+        2
+      ]
+    },
+    "52": {
+      "url": "https://sas.arkansas.gov/wp-content/uploads/2021/03/A.-Moore-Servicing-Companies-Inc..pdf",
+      "sha256": "861736cbdc9f3eac11c1aa34eb296378ce2c377fac49cfd00ffdf5b4654b0dcc",
+      "pages": [
+        1
+      ],
+      "image_only": true
+    },
+    "53": {
+      "url": "https://humanservices.arkansas.gov/wp-content/uploads/710-24-077-Smart-Chevrolet.pdf",
+      "sha256": "0ebf7ca7f4f712d7c729d26e5e2110e5f4f361eb4f1b6d59eb787447bcd94158",
+      "pages": [
+        1
+      ],
+      "image_only": true
+    },
+    "54": {
+      "url": "https://sas.arkansas.gov/wp-content/uploads/2021/05/D-B-Janitorial-Serivces-Inc..pdf",
+      "sha256": "e46dba1e7cd4c2bba42ec8ae8ea36634ad44e0fbf163329623a81d24e8cf8973",
+      "pages": [
+        1
+      ],
+      "image_only": true
+    },
+    "46": {
+      "url": "https://courts.navajo-nsn.gov/Bids/2026/Addendum%203%20-%20Proposal%20for%20Software%20and%20Implementation%20Services%20for%20a%20Court%20and%20Justice%20Partners%20Case%20Management%20Software%20Syst.pdf",
+      "sha256": "c44e70c7715733e9b2aefac5b1c6cd7069db91412a45a001594532e299bf08e3",
+      "pages": [
+        1
+      ]
+    },
+    "47": {
+      "url": "https://courts.navajo-nsn.gov/Bids/2026/11.20.26%20%20Bid%2026-08-4284SB%20NNJB%20CCMS%20RFP%20-%20Addendum%20No.%204.pdf",
+      "sha256": "c6a267a90751ab1313737be22ef81a4480f74efb9346d3c9718233f9d22b8b65",
+      "pages": [
+        1
+      ]
+    },
+    "62": {
+      "url": "https://hcr.ny.gov/system/files/documents/2025/07/addendum_3_1.pdf",
+      "sha256": "30192bdfb4b440848975541045cfbbdfa48824b4efee080d08308cd7075aada8",
+      "pages": [
+        1
+      ]
+    },
+    "63": {
+      "url": "https://www.ogdencity.gov/DocumentCenter/View/35900/Public-Safety-Community-Engagement-and-Reporting-Platform-RFP_Addendum-1",
+      "sha256": "a0b671ddef44d0672a2f456055d590a9eb569edb596cb0ab732c4b0484e3ff39",
+      "pages": [
+        1
+      ]
+    },
+    "64": {
+      "url": "https://www.ych.ca.gov/wp-content/uploads/2025/09/Addendum-RFP-deadline-extention-Pest-management-project.pdf",
+      "sha256": "89b404e414c8bc4fb143487721114a4f9b3341aace3cc3032f16360d60433a86",
+      "pages": [
+        1
+      ]
+    },
+    "70": {
+      "url": "https://www.hampton.gov/DocumentCenter/View/49877/ADDENDUM-NO-4---ITB-25-48SW---RE-WILLOW-OAKS-BOULEVARD?bidId=",
+      "sha256": "73297a624426eedf9c6ad031f56616e41a6a07612d9291c4253858e3759cf390",
+      "pages": [
+        1
+      ]
+    },
+    "71": {
+      "url": "https://www.panamacity.gov/DocumentCenter/View/9462/PC25-030-Addendum-No-3-?bidId=",
+      "sha256": "20927bc1fbec403a3dc067d6fab53df07e851e63ef5f67982f2b1ea25bc2bdfa",
+      "pages": [
+        1
+      ]
+    },
+    "74": {
+      "url": "https://www.rockfordil.gov/DocumentCenter/View/6762/ADDENDUM-1-RAILS-TO-TRAILS-ROCK-RIVER-SHORELINE-REPAIR-BID-NO-526-PW-044?bidId=",
+      "sha256": "51359ec75bf9fdf96905e63dd6202262ca54a97a450991da1885939e790fa5d5",
+      "pages": [
+        1
+      ]
+    },
+    "75": {
+      "url": "https://www.buffalony.gov/DocumentCenter/View/16888/Catering-and-Cooking-Senior-Picnic-ADDENDUM?bidId=",
+      "sha256": "6f4da9c376706460bde4c59757cf54ccf33e3152b1f3599a698f8185fed5cce3",
+      "pages": [
+        1
+      ]
+    },
+    "76": {
+      "url": "https://www.federalwaywa.gov/sites/default/files/2026-01/12526%202026%20OL%20Addendum%2001.pdf",
+      "sha256": "18956aa381ad1aed73a39d290994569610fc9373a1fa26a26c44059a981e5380",
+      "pages": [
+        1
+      ]
+    },
+    "77": {
+      "url": "https://www.buffalony.gov/DocumentCenter/View/16436/Composite-Poles---Addendum?bidId=",
+      "sha256": "e16c7d6302e6d2d7247f351f481b5d9b9bc6d549dd119762698df5aacd7d848e",
+      "pages": [
+        1
+      ]
+    },
+    "78": {
+      "url": "https://www.buffalony.gov/DocumentCenter/View/16869/Tiger-Flail-Mower-Parts-ADDENDUM?bidId=",
+      "sha256": "928b8b99ee701de0467bfbc4c5a14acf66f4f8faa8f17e959e107e032f96193e",
+      "pages": [
+        1
+      ]
+    },
+    "80": {
+      "url": "https://www.panamacity.gov/DocumentCenter/View/10438",
+      "sha256": "be89534e31ea188363cb4ff953cf1969f96569a76e1c9d59b9a5fb610c7f40a4",
+      "pages": [
+        1
+      ]
+    },
+    "81": {
+      "url": "https://www.lvmwd.gov/files/c15b8f1c0/2025%2BSewer%2BSystem%2BManagement%2BPlan%2BSSMP%2BAddendum%2BNo%2B1.pdf",
+      "sha256": "c2f1e963b5e1fe6b0452ec12e3afacdefbb068d938652f546d8ac37cb1768465",
+      "pages": [
+        1
+      ]
+    },
+    "83": {
+      "url": "https://webapp1.sanantonio.gov/RFPFiles/IFB_5708_202412180305300.pdf",
+      "sha256": "3be79438a4c792ab29ee0f23d6869310510e23cf7affd516998a577da4942ded",
+      "pages": [
+        1
+      ]
+    }
+  },
+  "labels": {
+    "0": [
+      "2026-10-26",
+      "0",
+      1
+    ],
+    "2": [
+      "2026-03-05",
+      "2",
+      1
+    ],
+    "2+1": [
+      "2026-03-19",
+      "1",
+      1
+    ],
+    "5": [
+      "2026-02-19",
+      "5",
+      2
+    ],
+    "7": [
+      "none",
+      null,
+      null
+    ],
+    "10": [
+      "2025-02-10",
+      "10",
+      1
+    ],
+    "11": [
+      "2025-07-01",
+      "11",
+      1
+    ],
+    "12": [
+      "2025-09-24",
+      "12",
+      1
+    ],
+    "17": [
+      "2024-11-04",
+      "17",
+      1
+    ],
+    "21": [
+      "2024-03-21",
+      "21",
+      1
+    ],
+    "22": [
+      "2024-01-24",
+      "22",
+      1
+    ],
+    "26": [
+      "postponed",
+      "26",
+      1
+    ],
+    "27": [
+      "postponed",
+      "27",
+      2
+    ],
+    "28": [
+      "2023-02-16",
+      "28",
+      1
+    ],
+    "30": [
+      "none",
+      null,
+      null
+    ],
+    "31": [
+      "postponed",
+      "31",
+      1
+    ],
+    "36": [
+      "2025-06-04",
+      "36",
+      1
+    ],
+    "37": [
+      "2025-09-11",
+      "37",
+      1
+    ],
+    "38": [
+      "2025-01-09",
+      "38",
+      1
+    ],
+    "39": [
+      "2025-09-09",
+      "39",
+      1
+    ],
+    "45": [
+      "2026-02-23",
+      "45",
+      1
+    ],
+    "48": [
+      "2026-07-10",
+      "48",
+      1
+    ],
+    "50": [
+      "2026-02-03",
+      "50",
+      1
+    ],
+    "51": [
+      "2026-07-15",
+      "51",
+      1
+    ],
+    "52": [
+      "none",
+      null,
+      null
+    ],
+    "53": [
+      "none",
+      null,
+      null
+    ],
+    "54": [
+      "none",
+      null,
+      null
+    ],
+    "46": [
+      "2026-12-11",
+      "46",
+      1
+    ],
+    "47": [
+      "2026-12-11",
+      "47",
+      1
+    ],
+    "62": [
+      "2025-07-18",
+      "62",
+      1
+    ],
+    "63": [
+      "2025-12-02",
+      "63",
+      1
+    ],
+    "64": [
+      "2025-10-01",
+      "64",
+      1
+    ],
+    "70": [
+      "2025-05-27",
+      "70",
+      1
+    ],
+    "71": [
+      "2025-02-05",
+      "71",
+      1
+    ],
+    "74": [
+      "2026-06-08",
+      "74",
+      1
+    ],
+    "75": [
+      "2026-06-16",
+      "75",
+      1
+    ],
+    "76": [
+      "2026-01-22",
+      "76",
+      1
+    ],
+    "77": [
+      "2026-04-24",
+      "77",
+      1
+    ],
+    "78": [
+      "2026-06-12",
+      "78",
+      1
+    ],
+    "80": [
+      "2025-08-21",
+      "80",
+      1
+    ],
+    "81": [
+      "2025-04-02",
+      "81",
+      1
+    ],
+    "83": [
+      "2025-01-10",
+      "83",
+      1
+    ]
+  },
+  "round_two": [
+    "46",
+    "47",
+    "62",
+    "63",
+    "64"
+  ],
+  "fresh": [
+    "70",
+    "71",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "80",
+    "81",
+    "83"
+  ]
+}
