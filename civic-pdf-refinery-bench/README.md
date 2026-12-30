@@ -6,6 +6,8 @@ DeLeon Systems LLC · First release · December 30, 2026
 
 A contractor reading a bid packet needs the **current deadline and the page that changed it**. A fast model that repeats a superseded date can cost the contractor a bid. Our benchmark asks how many correct, page-supported answers a rented GPU can deliver per minute and per dollar.
 
+**[New · 42 real public procurement cases](amendments/README.md)** — Compare PDF text with OCR on 50 pages. See [source documents and expected answers](amendments/SOURCES.md), recompute three CPU baselines and run the same tasks on a model. All three rule sets recovered eight of ten additional notices. The two misses are documented. Live GPU extraction accuracy is still unmeasured.
+
 **Start here:** [GB10 lane data](gb10.json) · [Audit and model runner](bench.py) · [PDF checks](check_pdf.py) · [90-day study](STUDY.md)
 
 ## Measured on Lium · December 29
