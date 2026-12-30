@@ -1,0 +1,360 @@
+[
+  {
+    "provider": "Lium",
+    "date": "2026-12-29",
+    "hardware": "NVIDIA GB10",
+    "model": "Qwen4-35B-A3B-NVFP4",
+    "engine": "Basalt v0.12.0",
+    "flags": [
+      "--max-running",
+      "32",
+      "--max-context",
+      "65536",
+      "--kv",
+      "int8",
+      "--spec",
+      "8",
+      "--drafter",
+      "dflash2",
+      "--vision",
+      "dynamic",
+      "--grammar",
+      "--ple-io",
+      "ram",
+      "--gpu",
+      "0"
+    ],
+    "lanes": [
+      {
+        "prompt_tokens": 151,
+        "completion_tokens": 256,
+        "decode_tps": 15.2,
+        "ttft_s": 5.3441
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 15.9,
+        "ttft_s": 5.3411
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 14.8,
+        "ttft_s": 5.3418
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 19.2,
+        "ttft_s": 5.3405
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 18.3,
+        "ttft_s": 5.3385
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 18.6,
+        "ttft_s": 5.3369
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 16.1,
+        "ttft_s": 5.3394
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 13.9,
+        "ttft_s": 5.345
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 14.6,
+        "ttft_s": 5.3395
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 16.9,
+        "ttft_s": 5.3384
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 19.2,
+        "ttft_s": 5.3443
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 15.0,
+        "ttft_s": 5.3417
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 15.3,
+        "ttft_s": 5.3427
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 18.0,
+        "ttft_s": 5.3456
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 16.8,
+        "ttft_s": 5.342
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 15.3,
+        "ttft_s": 5.3447
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 17.3,
+        "ttft_s": 5.3404
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 16.7,
+        "ttft_s": 5.3394
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 18.5,
+        "ttft_s": 5.3411
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 18.0,
+        "ttft_s": 5.3403
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 17.5,
+        "ttft_s": 5.3383
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 15.9,
+        "ttft_s": 5.3406
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 19.0,
+        "ttft_s": 5.3402
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 16.4,
+        "ttft_s": 5.343
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 14.5,
+        "ttft_s": 5.3446
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 17.0,
+        "ttft_s": 5.3397
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 17.9,
+        "ttft_s": 5.3431
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 15.0,
+        "ttft_s": 5.3409
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 17.0,
+        "ttft_s": 5.3451
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 16.1,
+        "ttft_s": 5.3402
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 18.6,
+        "ttft_s": 5.3401
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 14.0,
+        "ttft_s": 5.3413
+      }
+    ],
+    "wall_s": 19.01,
+    "completion_tokens": 8192,
+    "combined_decode_tps": 532.5,
+    "combined_end_to_end_tps": 430.93,
+    "combined_generation_window_tps": 599.56,
+    "ttft_mean_s": 5.3414,
+    "ttft_max_s": 5.3456
+  },
+  {
+    "provider": "Lium",
+    "date": "2026-12-29",
+    "hardware": "NVIDIA GB10",
+    "model": "Qwen4-35B-A3B-NVFP4",
+    "engine": "Basalt v0.12.0",
+    "flags": [
+      "--max-running",
+      "16",
+      "--max-context",
+      "65536",
+      "--kv",
+      "int8",
+      "--spec",
+      "8",
+      "--drafter",
+      "dflash2",
+      "--vision",
+      "dynamic",
+      "--grammar",
+      "--ple-io",
+      "ram",
+      "--gpu",
+      "0"
+    ],
+    "lanes": [
+      {
+        "prompt_tokens": 151,
+        "completion_tokens": 256,
+        "decode_tps": 22.4,
+        "ttft_s": 2.8013
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 33.4,
+        "ttft_s": 2.8022
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 24.7,
+        "ttft_s": 2.8
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 29.5,
+        "ttft_s": 2.8009
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 27.3,
+        "ttft_s": 2.8015
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 28.6,
+        "ttft_s": 2.7987
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 23.3,
+        "ttft_s": 2.8044
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 27.8,
+        "ttft_s": 2.7989
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 28.2,
+        "ttft_s": 2.8032
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 26.8,
+        "ttft_s": 2.8019
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 28.1,
+        "ttft_s": 2.8019
+      },
+      {
+        "prompt_tokens": 149,
+        "completion_tokens": 256,
+        "decode_tps": 28.6,
+        "ttft_s": 2.8018
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 25.4,
+        "ttft_s": 2.8014
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 25.5,
+        "ttft_s": 2.7999
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 24.0,
+        "ttft_s": 2.7993
+      },
+      {
+        "prompt_tokens": 150,
+        "completion_tokens": 256,
+        "decode_tps": 24.4,
+        "ttft_s": 2.8008
+      }
+    ],
+    "wall_s": 11.864,
+    "completion_tokens": 4096,
+    "combined_decode_tps": 428.0,
+    "combined_end_to_end_tps": 345.25,
+    "combined_generation_window_tps": 452.07,
+    "ttft_mean_s": 2.8011,
+    "ttft_max_s": 2.8044
+  }
+]
