@@ -2,15 +2,25 @@
 
 [![Compute powered by Lium](https://img.shields.io/badge/Compute_powered_by-Lium-145E56)](https://lium.io/)
 
-DeLeon Systems LLC · First release · December 30, 2026
+**Which deadline controls a bid, and how quickly can a system return evidence for it?**
 
-A contractor reading a bid packet needs the **current deadline and the page that changed it**. A fast model that repeats a superseded date can cost the contractor a bid. Our benchmark asks how many correct, page-supported answers a rented GPU can deliver per minute and per dollar.
+[Results CSV](answers.csv) · [Throughput CSV](batches.csv) · [Source PDFs and labels](amendments/SOURCES.md) · [Measurement guide](METHODS.md) · [Research plan](STUDY.md)
 
-**[New · 42 real public procurement cases](amendments/README.md)** — Compare PDF text with OCR on 50 pages. See [source documents and expected answers](amendments/SOURCES.md), recompute three CPU baselines and run the same tasks on a model. All three rule sets recovered eight of ten additional notices. The two misses are documented. Live GPU extraction accuracy is still unmeasured.
+## What changed when we tuned the rules?
 
-**Start here:** [GB10 lane data](gb10.json) · [Audit and model runner](bench.py) · [PDF checks](check_pdf.py) · [90-day study](STUDY.md)
+On 32 development notices, OCR went from **25 to 32 correct**. On ten additional notices, every version got **eight correct**. All three missed the same two cases, [74 and 80](amendments/README.md). A perfect development score would have hidden both failures.
 
-## Measured on Lium · December 29
+| CPU rules | Development text | Development OCR | Additional text | Additional OCR |
+|---|---:|---:|---:|---:|
+| Original | 24/32 | 25/32 | 8/10 | 8/10 |
+| Filter unrelated events | 27/32 | 28/32 | 8/10 | 8/10 |
+| Add proposal wording | 31/32 | 32/32 | 8/10 | 8/10 |
+
+A correct answer needs the date or status, document and page together. [Inspect the 42-case study](amendments/README.md) for examples, limitations and rerun instructions. The next test needs unseen notices from different issuers.
+
+## How much does a larger batch buy?
+
+![At 32 lanes throughput rose 24.8% while first-token delay rose 90.7%.](tradeoff.svg)
 
 Compute powered by [Lium](https://lium.io/). DeLeon Systems rented one NVIDIA GB10 and ran Basalt v0.12.0 with Qwen4-35B-A3B-NVFP4. These are two short-prompt observations, one per setting. Both used 149–151 input tokens and 256 output tokens per request, 65,536 context, int8 KV, DFlash2, spec 8 and RAM PLE I/O.
 
@@ -23,16 +33,17 @@ Doubling concurrency raised wall-clock throughput 24.8% and added 2.54 seconds t
 
 ## Audit in under a minute
 
-Download this folder or check out the civic-pdf-refinery-bench branch and enter the folder of the same name. Python 3.10+ is sufficient for the first command.
+Download this folder or enter the civic-pdf-refinery-bench folder in this checkout. Python 3.10+ is sufficient for the first command.
 
 ~~~sh
+python report.py
 python bench.py
 # Optional PDF check in an isolated environment
 python -m pip install PyMuPDF==1.26.6
 python check_pdf.py
 ~~~
 
-The first command recomputes totals, throughput and first-token means from 48 sanitized lane observations. It cannot replay the original prompts. The second generates 64 synthetic notices with an amendment or withdrawal, extracts their text and tests known answers against the page and quote. Five local CPU passes each processed 317 pages and accepted 64 valid examples while rejecting 192 altered examples. Median elapsed time was 0.1174 s per pass on Python 3.12.16, excluding generation. This checks the evaluator on simple digital text. Scans, OCR and model answers are separate tests.
+The report checks both CSVs and the figure against the original JSON. The batch audit recomputes totals, throughput and first-token means from 48 sanitized lane observations. It cannot replay the original prompts. The optional PDF check generates 64 synthetic notices with an amendment or withdrawal, extracts their text and tests known answers against the page and quote. Five local CPU passes each processed 317 pages and accepted 64 valid examples while rejecting 192 altered examples. Median elapsed time was 0.1174 s per pass on Python 3.12.16, excluding generation. This checks the evaluator on simple digital text. Scans, OCR and model answers are separate tests.
 
 ## Compare two served models
 

@@ -2,7 +2,7 @@
 
 **Question.** Which configuration returns the most correct, page-supported bid facts per rental dollar at an acceptable latency for small contractors?
 
-**Compute powered by [Lium](https://lium.io/)** for the historical GB10 runs. The additional credit request is pending submission or review. The allocation below is proposed.
+**Compute powered by [Lium](https://lium.io/)** for the historical GB10 runs. This is the original research plan. The allocation below is a proposal and establishes no award or spend.
 
 | Window | GPU-hour ceiling | Deliverable |
 |---|---:|---|

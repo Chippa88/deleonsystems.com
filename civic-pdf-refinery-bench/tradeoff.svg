@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" font-family="sans-serif" fill="#f5fafb">
+<title>GB10 batch throughput and mean first-token delay</title>
+<rect width="900" height="270" rx="12" fill="#102539"/>
+<text x="28" y="39" font-size="16" fill="#a6c4d6">DELEON SYSTEMS   /   GB10     •     256 OUTPUT TOKENS PER REQUEST</text>
+<text x="145" y="85" font-size="20">Output tokens / second</text>
+<text x="28" y="129" font-size="19">16 lanes</text>
+<rect x="145" y="108" width="180" height="26" fill="#58d8c2"/>
+<text x="335" y="129" font-size="19">345.25</text>
+<text x="28" y="182" font-size="19">32 lanes</text>
+<rect x="145" y="161" width="225" height="26" fill="#58d8c2"/>
+<text x="380" y="182" font-size="19">430.93</text>
+<text x="535" y="85" font-size="20">First token / seconds</text>
+<rect x="535" y="108" width="118" height="26" fill="#ffba72"/>
+<text x="663" y="129" font-size="19">2.801</text>
+<rect x="535" y="161" width="225" height="26" fill="#ffba72"/>
+<text x="770" y="182" font-size="19">5.341</text>
+<text x="28" y="239" font-size="16" fill="#a6c4d6">One batch per width   /   Each panel starts at zero and uses its own scale.</text></svg>

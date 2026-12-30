@@ -1,0 +1,13 @@
+method,mode,split,cases,correct,wrong_assertion,missing_or_invalid,failed_ids
+baseline,text,development,32,24,4,4,21 22 30 45 47 62 63 64
+baseline,text,additional,10,8,0,2,74 80
+baseline,ocr,development,32,25,3,4,21 22 30 47 62 63 64
+baseline,ocr,additional,10,8,0,2,74 80
+revised,text,development,32,27,0,5,45 47 62 63 64
+revised,text,additional,10,8,0,2,74 80
+revised,ocr,development,32,28,0,4,47 62 63 64
+revised,ocr,additional,10,8,0,2,74 80
+tuned,text,development,32,31,0,1,45
+tuned,text,additional,10,8,0,2,74 80
+tuned,ocr,development,32,32,0,0,
+tuned,ocr,additional,10,8,0,2,74 80
