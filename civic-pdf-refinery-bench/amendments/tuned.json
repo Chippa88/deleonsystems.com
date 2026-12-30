@@ -1,0 +1,846 @@
+{
+  "method": "rules-v3",
+  "lanes": 1,
+  "results": [
+    {
+      "case": "0",
+      "mode": "text",
+      "prediction": [
+        "2026-10-26",
+        "0",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "0",
+      "mode": "ocr",
+      "prediction": [
+        "2026-10-26",
+        "0",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "2",
+      "mode": "text",
+      "prediction": [
+        "2026-03-05",
+        "2",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "2",
+      "mode": "ocr",
+      "prediction": [
+        "2026-03-05",
+        "2",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "2+1",
+      "mode": "text",
+      "prediction": [
+        "2026-03-19",
+        "1",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "2+1",
+      "mode": "ocr",
+      "prediction": [
+        "2026-03-19",
+        "1",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "5",
+      "mode": "text",
+      "prediction": [
+        "2026-02-19",
+        "5",
+        2
+      ],
+      "exact": true
+    },
+    {
+      "case": "5",
+      "mode": "ocr",
+      "prediction": [
+        "2026-02-19",
+        "5",
+        2
+      ],
+      "exact": true
+    },
+    {
+      "case": "7",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "7",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "10",
+      "mode": "text",
+      "prediction": [
+        "2025-02-10",
+        "10",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "10",
+      "mode": "ocr",
+      "prediction": [
+        "2025-02-10",
+        "10",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "11",
+      "mode": "text",
+      "prediction": [
+        "2025-07-01",
+        "11",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "11",
+      "mode": "ocr",
+      "prediction": [
+        "2025-07-01",
+        "11",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "12",
+      "mode": "text",
+      "prediction": [
+        "2025-09-24",
+        "12",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "12",
+      "mode": "ocr",
+      "prediction": [
+        "2025-09-24",
+        "12",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "17",
+      "mode": "text",
+      "prediction": [
+        "2024-11-04",
+        "17",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "17",
+      "mode": "ocr",
+      "prediction": [
+        "2024-11-04",
+        "17",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "21",
+      "mode": "text",
+      "prediction": [
+        "2024-03-21",
+        "21",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "21",
+      "mode": "ocr",
+      "prediction": [
+        "2024-03-21",
+        "21",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "22",
+      "mode": "text",
+      "prediction": [
+        "2024-01-24",
+        "22",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "22",
+      "mode": "ocr",
+      "prediction": [
+        "2024-01-24",
+        "22",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "26",
+      "mode": "text",
+      "prediction": [
+        "postponed",
+        "26",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "26",
+      "mode": "ocr",
+      "prediction": [
+        "postponed",
+        "26",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "27",
+      "mode": "text",
+      "prediction": [
+        "postponed",
+        "27",
+        2
+      ],
+      "exact": true
+    },
+    {
+      "case": "27",
+      "mode": "ocr",
+      "prediction": [
+        "postponed",
+        "27",
+        2
+      ],
+      "exact": true
+    },
+    {
+      "case": "28",
+      "mode": "text",
+      "prediction": [
+        "2023-02-16",
+        "28",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "28",
+      "mode": "ocr",
+      "prediction": [
+        "2023-02-16",
+        "28",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "30",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "30",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "31",
+      "mode": "text",
+      "prediction": [
+        "postponed",
+        "31",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "31",
+      "mode": "ocr",
+      "prediction": [
+        "postponed",
+        "31",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "36",
+      "mode": "text",
+      "prediction": [
+        "2025-06-04",
+        "36",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "36",
+      "mode": "ocr",
+      "prediction": [
+        "2025-06-04",
+        "36",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "37",
+      "mode": "text",
+      "prediction": [
+        "2025-09-11",
+        "37",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "37",
+      "mode": "ocr",
+      "prediction": [
+        "2025-09-11",
+        "37",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "38",
+      "mode": "text",
+      "prediction": [
+        "2025-01-09",
+        "38",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "38",
+      "mode": "ocr",
+      "prediction": [
+        "2025-01-09",
+        "38",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "39",
+      "mode": "text",
+      "prediction": [
+        "2025-09-09",
+        "39",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "39",
+      "mode": "ocr",
+      "prediction": [
+        "2025-09-09",
+        "39",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "45",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": false
+    },
+    {
+      "case": "45",
+      "mode": "ocr",
+      "prediction": [
+        "2026-02-23",
+        "45",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "48",
+      "mode": "text",
+      "prediction": [
+        "2026-07-10",
+        "48",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "48",
+      "mode": "ocr",
+      "prediction": [
+        "2026-07-10",
+        "48",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "50",
+      "mode": "text",
+      "prediction": [
+        "2026-02-03",
+        "50",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "50",
+      "mode": "ocr",
+      "prediction": [
+        "2026-02-03",
+        "50",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "51",
+      "mode": "text",
+      "prediction": [
+        "2026-07-15",
+        "51",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "51",
+      "mode": "ocr",
+      "prediction": [
+        "2026-07-15",
+        "51",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "52",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "52",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "53",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "53",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "54",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "54",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": true
+    },
+    {
+      "case": "46",
+      "mode": "text",
+      "prediction": [
+        "2026-12-11",
+        "46",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "46",
+      "mode": "ocr",
+      "prediction": [
+        "2026-12-11",
+        "46",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "47",
+      "mode": "text",
+      "prediction": [
+        "2026-12-11",
+        "47",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "47",
+      "mode": "ocr",
+      "prediction": [
+        "2026-12-11",
+        "47",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "62",
+      "mode": "text",
+      "prediction": [
+        "2025-07-18",
+        "62",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "62",
+      "mode": "ocr",
+      "prediction": [
+        "2025-07-18",
+        "62",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "63",
+      "mode": "text",
+      "prediction": [
+        "2025-12-02",
+        "63",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "63",
+      "mode": "ocr",
+      "prediction": [
+        "2025-12-02",
+        "63",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "64",
+      "mode": "text",
+      "prediction": [
+        "2025-10-01",
+        "64",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "64",
+      "mode": "ocr",
+      "prediction": [
+        "2025-10-01",
+        "64",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "70",
+      "mode": "text",
+      "prediction": [
+        "2025-05-27",
+        "70",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "70",
+      "mode": "ocr",
+      "prediction": [
+        "2025-05-27",
+        "70",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "71",
+      "mode": "text",
+      "prediction": [
+        "2025-02-05",
+        "71",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "71",
+      "mode": "ocr",
+      "prediction": [
+        "2025-02-05",
+        "71",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "74",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": false
+    },
+    {
+      "case": "74",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": false
+    },
+    {
+      "case": "75",
+      "mode": "text",
+      "prediction": [
+        "2026-06-16",
+        "75",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "75",
+      "mode": "ocr",
+      "prediction": [
+        "2026-06-16",
+        "75",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "76",
+      "mode": "text",
+      "prediction": [
+        "2026-01-22",
+        "76",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "76",
+      "mode": "ocr",
+      "prediction": [
+        "2026-01-22",
+        "76",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "77",
+      "mode": "text",
+      "prediction": [
+        "2026-04-24",
+        "77",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "77",
+      "mode": "ocr",
+      "prediction": [
+        "2026-04-24",
+        "77",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "78",
+      "mode": "text",
+      "prediction": [
+        "2026-06-12",
+        "78",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "78",
+      "mode": "ocr",
+      "prediction": [
+        "2026-06-12",
+        "78",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "80",
+      "mode": "text",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": false
+    },
+    {
+      "case": "80",
+      "mode": "ocr",
+      "prediction": [
+        "none",
+        null,
+        null
+      ],
+      "exact": false
+    },
+    {
+      "case": "81",
+      "mode": "text",
+      "prediction": [
+        "2025-04-02",
+        "81",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "81",
+      "mode": "ocr",
+      "prediction": [
+        "2025-04-02",
+        "81",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "83",
+      "mode": "text",
+      "prediction": [
+        "2025-01-10",
+        "83",
+        1
+      ],
+      "exact": true
+    },
+    {
+      "case": "83",
+      "mode": "ocr",
+      "prediction": [
+        "2025-01-10",
+        "83",
+        1
+      ],
+      "exact": true
+    }
+  ]
+}
