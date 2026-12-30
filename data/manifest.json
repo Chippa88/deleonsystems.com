@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-30T12:30:00Z",
+  "feeds": [
+    {
+      "feed": "bid-watch-demo",
+      "title": "Bid Watch (Demonstration dataset)",
+      "path": "feeds/bid-watch-demo.json",
+      "recordCount": 4,
+      "generatedAt": "2026-12-30T10:30:00Z",
+      "isDemonstration": true,
+      "eventTypes": [
+        "bid_solicitation"
+      ],
+      "sha256": "3067612936e8a3f86de7284c70ef0ea2e9e2ea108bb9db1573ad380c18691b7b"
+    },
+    {
+      "feed": "business-funding",
+      "title": "Business funding opportunities",
+      "path": "feeds/business-funding.json",
+      "recordCount": 120,
+      "generatedAt": "2026-12-30T10:59:10.423Z",
+      "isDemonstration": false,
+      "eventTypes": [
+        "funding_opportunity"
+      ],
+      "sha256": "4d1d97675c58f6e0aed2d281b8389c52f744e566d1d9b160dd6adb54161bfc0e"
+    },
+    {
+      "feed": "contract-renewals",
+      "title": "Federal contract renewals",
+      "path": "feeds/contract-renewals.json",
+      "recordCount": 240,
+      "generatedAt": "2026-12-30T10:57:59.156Z",
+      "isDemonstration": false,
+      "eventTypes": [
+        "contract_expiration"
+      ],
+      "sha256": "4763f687e4a3b7392a6991988f80bdc5f9891b7f794e5084377a811b105008cd"
+    },
+    {
+      "feed": "expansion-watch-demo",
+      "title": "Expansion Watch (Demonstration dataset)",
+      "path": "feeds/expansion-watch-demo.json",
+      "recordCount": 6,
+      "generatedAt": "2026-12-30T10:30:00Z",
+      "isDemonstration": true,
+      "eventTypes": [
+        "facility_expansion"
+      ],
+      "sha256": "135f9cea6cf03a0f10d9abb7b47652957bd83db77740f55ccf55118e67fc9845"
+    },
+    {
+      "feed": "regional-watch",
+      "title": "Missouri and Oklahoma watchlist",
+      "path": "feeds/regional-watch.json",
+      "recordCount": 12,
+      "generatedAt": "2026-12-30T12:30:00Z",
+      "isDemonstration": false,
+      "eventTypes": [
+        "bid_solicitation",
+        "contract_expiration",
+        "facility_expansion",
+        "funding_opportunity"
+      ],
+      "sha256": "f78baed565c6f99000aabb1acdc60bdaa09905a13ff21f6049c40785ce3dff1d"
+    }
+  ]
+}

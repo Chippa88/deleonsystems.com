@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "feed": "bid-watch-demo",
+  "title": "Bid Watch (Demonstration dataset)",
+  "description": "Clearly labeled demonstration solicitation records illustrating Bid Watch workflows until SAM_API_KEY and municipal bid-board scrapers are configured.",
+  "generatedAt": "2026-12-30T10:30:00Z",
+  "generator": {
+    "name": "scripts/ingest/demo-feeds.ts",
+    "version": "1.0.0"
+  },
+  "isDemonstration": true,
+  "coverage": {
+    "note": "Synthetic demonstration fixtures only. Connect SAM_API_KEY to add live SAM.gov solicitations."
+  },
+  "sources": [
+    {
+      "name": "DeLeon Systems Demonstration Solicitation Fixtures",
+      "url": "https://example.com/demo/bid-watch",
+      "retrievedAt": "2026-12-30T10:30:00Z",
+      "notes": "Reserved example.com URLs confirm demonstration status."
+    }
+  ],
+  "records": [
+    {
+      "id": "demo-bid-ok-hvac-01",
+      "title": "Demonstration RFP: Multi-building HVAC preventive maintenance & chiller retrofit",
+      "organization": {
+        "name": "Northeast Oklahoma Regional Facilities District (Demonstration Issuer)",
+        "role": "issuer"
+      },
+      "counterparty": null,
+      "location": {
+        "city": "Grove",
+        "region": "OK",
+        "country": "US",
+        "postalCode": "74344",
+        "coordinates": {
+          "lat": 36.593,
+          "lon": -94.769
+        },
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Plumbing, Heating, and Air-Conditioning Contractors",
+        "sector": "construction",
+        "naics": "238220"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-28T08:30:00Z",
+      "deadline": {
+        "date": "2027-01-19",
+        "kind": "response_due",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Illustrative public solicitation modeling a 3-year commercial HVAC preventive maintenance and chiller control upgrade contract across four public facilities. Shown as a demonstration until SAM_API_KEY and municipal bid scrapers are enabled.",
+        "rationale": "Demonstration of a confirmed_event bid solicitation: illustrates response-deadline urgency badges, amendment tracking hooks and NAICS 238220 filtering.",
+        "estimatedValueUsd": 640000,
+        "valueBasis": "ceiling"
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Demonstration Municipal Procurement Portal Fixture",
+        "publisher": "DeLeon Systems Demonstration Dataset",
+        "url": "https://example.com/demo/bids/ok-hvac-01",
+        "retrievedAt": "2026-12-30T10:30:00Z",
+        "recordId": "DEMO-RFP-2027-014"
+      },
+      "verification": {
+        "status": "demonstration",
+        "lastVerifiedAt": "2026-12-30T10:30:00Z",
+        "method": "Synthetic demonstration fixture illustrating Bid Watch solicitation schema. Connect SAM_API_KEY via GitHub Actions to ingest live federal solicitations."
+      },
+      "isDemonstration": true,
+      "tags": [
+        "Demonstration",
+        "RFP",
+        "HVAC",
+        "Small business set-aside"
+      ]
+    },
+    {
+      "id": "demo-bid-ar-water-02",
+      "title": "Demonstration IFB: Municipal water treatment SCADA telemetry & PLC replacement",
+      "organization": {
+        "name": "Ozark Water & Sewer Authority (Demonstration Issuer)",
+        "role": "issuer"
+      },
+      "counterparty": null,
+      "location": {
+        "city": "Fayetteville",
+        "region": "AR",
+        "country": "US",
+        "postalCode": "72701",
+        "coordinates": {
+          "lat": 36.0626,
+          "lon": -94.1574
+        },
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Electrical Contractors and Other Wiring Installation Contractors",
+        "sector": "energy-utilities",
+        "naics": "238210"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-27T15:00:00Z",
+      "deadline": {
+        "date": "2027-01-28",
+        "kind": "response_due",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Illustrative Invitation for Bids modeling SCADA RTU/PLC modernization across six booster pump stations, including cellular failover telemetry and commissioning.",
+        "rationale": "Demonstration of a confirmed_event municipal IFB with an upcoming mandatory pre-bid deadline; shows how Bid Watch surfaces electrical and industrial-controls tenders.",
+        "estimatedValueUsd": 1150000,
+        "valueBasis": "ceiling"
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Demonstration Utility Bid Board Fixture",
+        "publisher": "DeLeon Systems Demonstration Dataset",
+        "url": "https://example.com/demo/bids/ar-water-02",
+        "retrievedAt": "2026-12-30T10:30:00Z",
+        "recordId": "DEMO-IFB-2027-088"
+      },
+      "verification": {
+        "status": "demonstration",
+        "lastVerifiedAt": "2026-12-30T10:30:00Z",
+        "method": "Synthetic demonstration fixture illustrating Bid Watch municipal IFB ingestion. Not a live bid."
+      },
+      "isDemonstration": true,
+      "tags": [
+        "Demonstration",
+        "IFB",
+        "SCADA",
+        "Utilities"
+      ]
+    },
+    {
+      "id": "demo-bid-ks-fleet-03",
+      "title": "Demonstration RFQ: Standby diesel generator load-bank testing & service agreement",
+      "organization": {
+        "name": "South Central Kansas County Facilities (Demonstration Issuer)",
+        "role": "issuer"
+      },
+      "counterparty": null,
+      "location": {
+        "city": "Wichita",
+        "region": "KS",
+        "country": "US",
+        "postalCode": "67202",
+        "coordinates": {
+          "lat": 37.6872,
+          "lon": -97.3301
+        },
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Facilities Support Services",
+        "sector": "facilities-services",
+        "naics": "561210"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-29T10:15:00Z",
+      "deadline": {
+        "date": "2027-02-12",
+        "kind": "response_due",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Illustrative RFQ modeling annual NFPA 110 load-bank testing, fuel polishing and emergency dispatch coverage for 18 county standby generators.",
+        "rationale": "Demonstration of recurring service-contract solicitation formatting and facilities-services sector tagging.",
+        "estimatedValueUsd": 285000,
+        "valueBasis": "ceiling"
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Demonstration County Procurement Fixture",
+        "publisher": "DeLeon Systems Demonstration Dataset",
+        "url": "https://example.com/demo/bids/ks-fleet-03",
+        "retrievedAt": "2026-12-30T10:30:00Z",
+        "recordId": "DEMO-RFQ-2027-041"
+      },
+      "verification": {
+        "status": "demonstration",
+        "lastVerifiedAt": "2026-12-30T10:30:00Z",
+        "method": "Synthetic demonstration fixture illustrating RFQ schema. Not a live bid."
+      },
+      "isDemonstration": true,
+      "tags": [
+        "Demonstration",
+        "RFQ",
+        "Generators",
+        "Facilities"
+      ]
+    },
+    {
+      "id": "demo-bid-mo-cyber-04",
+      "title": "Demonstration Pre-Solicitation: Regional transit farebox network security audit",
+      "organization": {
+        "name": "Southwest Missouri Transit District (Demonstration Issuer)",
+        "role": "issuer"
+      },
+      "counterparty": null,
+      "location": {
+        "city": "Joplin",
+        "region": "MO",
+        "country": "US",
+        "postalCode": "64801",
+        "coordinates": {
+          "lat": 37.0842,
+          "lon": -94.5133
+        },
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Computer Systems Design Services",
+        "sector": "it-telecom",
+        "naics": "541512"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-29T14:45:00Z",
+      "deadline": {
+        "date": "2027-02-26",
+        "kind": "estimated",
+        "isEstimated": true
+      },
+      "opportunity": {
+        "summary": "Illustrative sources-sought / pre-solicitation record modeling an anticipated RFP for municipal transit network segmentation and PCI audit services.",
+        "rationale": "Demonstration of an inferred_opportunity pre-solicitation: response date is estimated from board minutes pending formal RFP release.",
+        "estimatedValueUsd": 195000,
+        "valueBasis": "reported"
+      },
+      "classification": "inferred_opportunity",
+      "source": {
+        "name": "Demonstration Pre-Solicitation Fixture",
+        "publisher": "DeLeon Systems Demonstration Dataset",
+        "url": "https://example.com/demo/bids/mo-cyber-04",
+        "retrievedAt": "2026-12-30T10:30:00Z",
+        "recordId": "DEMO-PRESOL-2027-007"
+      },
+      "verification": {
+        "status": "demonstration",
+        "lastVerifiedAt": "2026-12-30T10:30:00Z",
+        "method": "Synthetic demonstration fixture illustrating inferred pre-solicitation notices. Not a live bid."
+      },
+      "isDemonstration": true,
+      "tags": [
+        "Demonstration",
+        "Pre-solicitation",
+        "Cybersecurity",
+        "IT"
+      ]
+    }
+  ]
+}

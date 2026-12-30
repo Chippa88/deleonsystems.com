@@ -1,0 +1,674 @@
+{
+  "schemaVersion": "1.0",
+  "feed": "regional-watch",
+  "title": "Missouri and Oklahoma watchlist",
+  "description": "Source-checked changes, procurement dates and announced projects.",
+  "generatedAt": "2026-12-30T12:30:00Z",
+  "generator": {
+    "name": "DeLeon editorial review",
+    "version": "1.0.0"
+  },
+  "isDemonstration": false,
+  "sources": [
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_M2418-01%20Add%202%20Plans%20&%20Specs.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_R2522-01%20Add%201%20Plans%20&%20Specs.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/R2412-01%20IFB.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_O2532-01%20-%20IFB.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_O2447-01%20-%20IFB.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Missouri Office of Administration",
+      "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_X2524-01%20-%20Final%20IFB.pdf#page=1",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Oklahoma OMES",
+      "url": "https://apps.ok.gov/dcs/solicit/app/solicitationDetail.php?solID=4174",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Oklahoma OMES",
+      "url": "https://oklahoma.gov/omes/services/information-services/it-contracts/contracts/sw1050tek.html",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Oklahoma Department of Commerce",
+      "url": "https://www.okcommerce.gov/OIEP/",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Greenheck Group",
+      "url": "https://greenheckgroup.com/why-we-keep-winning/",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Oklahoma Department of Commerce",
+      "url": "https://www.okcommerce.gov/webco-industries-selects-port-muskogee-to-expand-its-oklahoma-operations/",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    },
+    {
+      "name": "Oklahoma Department of Commerce",
+      "url": "https://www.okcommerce.gov/park-aerospace-chooses-tulsa-international-airport-for-new-advanced-composite-materials-facility/",
+      "retrievedAt": "2026-12-30T12:30:00Z"
+    }
+  ],
+  "records": [
+    {
+      "id": "M2418-01",
+      "title": "Fulton State Hospital mechanical replacement",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "Fulton",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "HVAC",
+        "sector": "construction"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-14",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Addendum 2 confirms the change made by Addendum 1. Technical questions close Jan 6 at noon, separate from the bid opening.",
+        "rationale": "Suggested next step: Check both mechanical and electrical quotes for drive installation coverage."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Fulton State Hospital mechanical replacement",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_M2418-01%20Add%202%20Plans%20&%20Specs.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "M2418-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "M2418-01",
+        "HVAC"
+      ],
+      "amendment": {
+        "previousDate": "2027-01-07",
+        "invitation": "https://oa.mo.gov/sites/default/files/bid-opportunities/M2418-01%20IFB.pdf#page=1",
+        "index": "https://oa.mo.gov/facilities/bid-opportunities/projects-bidding"
+      }
+    },
+    {
+      "id": "R2522-01",
+      "title": "Troop F radio tower replacement",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "Jefferson City",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Telecommunications",
+        "sector": "it-telecom"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-19",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Addendum 1 revises the invitation and updates contacts.",
+        "rationale": "Suggested next step: Review the revised bid calendar and confirm the updated project contact."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Troop F radio tower replacement",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_R2522-01%20Add%201%20Plans%20&%20Specs.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "R2522-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "R2522-01",
+        "Telecommunications"
+      ],
+      "amendment": {
+        "previousDate": "2027-01-07",
+        "invitation": "https://oa.mo.gov/sites/default/files/bid-opportunities/_R2522-01%20-%20IFB.pdf#page=1",
+        "index": "https://oa.mo.gov/facilities/bid-opportunities/projects-bidding"
+      }
+    },
+    {
+      "id": "R2412-01",
+      "title": "Flight operations office conversion",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "Jefferson City",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Commercial interiors",
+        "sector": "construction"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-14",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The invitation and state index list the same bid date.",
+        "rationale": "Suggested next step: Confirm eligibility after the December 29 pre-bid meeting."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Flight operations office conversion",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/R2412-01%20IFB.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "R2412-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "R2412-01",
+        "Commercial interiors"
+      ]
+    },
+    {
+      "id": "O2532-01",
+      "title": "Jennings State Office Building renovations",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "St. Louis",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Commercial interiors",
+        "sector": "construction"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-21",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The invitation and state index list the same bid date.",
+        "rationale": "Suggested next step: Review meeting instructions for January 7 at 10 a.m."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Jennings State Office Building renovations",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_O2532-01%20-%20IFB.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "O2532-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "O2532-01",
+        "Commercial interiors"
+      ]
+    },
+    {
+      "id": "O2447-01",
+      "title": "Broadway office generator relocation",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "Jefferson City",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Electrical",
+        "sector": "energy-utilities"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-28",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The invitation and state index list the same bid date.",
+        "rationale": "Suggested next step: Check site access before the January 14 pre-bid meeting at 10 a.m."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Broadway office generator relocation",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_O2447-01%20-%20IFB.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "O2447-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "O2447-01",
+        "Electrical"
+      ]
+    },
+    {
+      "id": "X2524-01",
+      "title": "Trail of Tears State Park campsite upgrades",
+      "organization": {
+        "name": "Missouri Office of Administration",
+        "role": "buyer"
+      },
+      "location": {
+        "city": "Jackson",
+        "region": "MO",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Site development",
+        "sector": "construction"
+      },
+      "eventType": "bid_solicitation",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-28",
+        "kind": "bid_opening",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The invitation and state index list the same bid date.",
+        "rationale": "Suggested next step: Review the scope for converting 35 basic sites to 32 premium sites."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Trail of Tears State Park campsite upgrades",
+        "publisher": "Missouri Office of Administration",
+        "url": "https://oa.mo.gov/sites/default/files/bid-opportunities/_X2524-01%20-%20Final%20IFB.pdf#page=1",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "X2524-01"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "X2524-01",
+        "Site development"
+      ]
+    },
+    {
+      "id": "SW1010",
+      "title": "Adobe software and services",
+      "organization": {
+        "name": "Oklahoma OMES",
+        "role": "issuer"
+      },
+      "location": {
+        "city": null,
+        "region": "OK",
+        "country": "US",
+        "precision": "region"
+      },
+      "industry": {
+        "label": "Software",
+        "sector": "it-telecom"
+      },
+      "eventType": "contract_expiration",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-01-30",
+        "kind": "contract_end",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The state lists renewals for Carahsoft, HIED and SHI through January 30.",
+        "rationale": "Suggested next step: Check for a successor contract before investing in a proposal. An agreement end date does not establish a new solicitation."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Adobe software and services",
+        "publisher": "Oklahoma OMES",
+        "url": "https://apps.ok.gov/dcs/solicit/app/solicitationDetail.php?solID=4174",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "SW1010"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "SW1010",
+        "Software"
+      ]
+    },
+    {
+      "id": "SW1050TEK",
+      "title": "DBITS technology services",
+      "organization": {
+        "name": "Oklahoma OMES",
+        "role": "issuer"
+      },
+      "location": {
+        "city": null,
+        "region": "OK",
+        "country": "US",
+        "precision": "region"
+      },
+      "industry": {
+        "label": "IT services",
+        "sector": "it-telecom"
+      },
+      "eventType": "contract_expiration",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-03-31",
+        "kind": "contract_end",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "The TekSystems Global contract and agreement have the same listed end date.",
+        "rationale": "Suggested next step: Monitor the state portal for a replacement or extension. An agreement end date does not establish a new solicitation."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "DBITS technology services",
+        "publisher": "Oklahoma OMES",
+        "url": "https://oklahoma.gov/omes/services/information-services/it-contracts/contracts/sw1050tek.html",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "SW1050TEK"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "SW1050TEK",
+        "IT services"
+      ]
+    },
+    {
+      "id": "OIEP-2027",
+      "title": "Oklahoma Innovation Expansion Program",
+      "organization": {
+        "name": "Oklahoma Department of Commerce",
+        "role": "funder"
+      },
+      "location": {
+        "city": null,
+        "region": "OK",
+        "country": "US",
+        "precision": "region"
+      },
+      "industry": {
+        "label": "Capital investment",
+        "sector": "community-development"
+      },
+      "eventType": "funding_opportunity",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": "2027-04-09",
+        "kind": "application_close",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Applications scheduled March 29 at 8 a.m. through April 9 at 5 p.m. Central. This incentive uses payroll tax rebates.",
+        "rationale": "Suggested next step: Check project eligibility and payroll requirements before applying."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Oklahoma Innovation Expansion Program",
+        "publisher": "Oklahoma Department of Commerce",
+        "url": "https://www.okcommerce.gov/OIEP/",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "OIEP-2027"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "OIEP-2027",
+        "Capital investment"
+      ]
+    },
+    {
+      "id": "OK-OWA-GH",
+      "title": "Owasso production launch",
+      "organization": {
+        "name": "Greenheck Group",
+        "role": "company"
+      },
+      "location": {
+        "city": "Owasso",
+        "region": "OK",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Manufacturing",
+        "sector": "manufacturing"
+      },
+      "eventType": "facility_expansion",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": null,
+        "kind": "none",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Greenheck acquired the facility and expects production in spring 2027. The first business unit plans to use 380,000 square feet.",
+        "rationale": "Suggested next step: Ask who is responsible for wireless coverage testing before startup. No open purchase or unassigned budget has been confirmed."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Owasso production launch",
+        "publisher": "Greenheck Group",
+        "url": "https://greenheckgroup.com/why-we-keep-winning/",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "OK-OWA-GH"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "OK-OWA-GH",
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "OK-MUS-WEB",
+      "title": "Port Muskogee facility upgrades",
+      "organization": {
+        "name": "Webco Industries",
+        "role": "company"
+      },
+      "location": {
+        "city": "Muskogee",
+        "region": "OK",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Steel processing",
+        "sector": "manufacturing"
+      },
+      "eventType": "facility_expansion",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": null,
+        "kind": "none",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Webco and Port Muskogee announced plans to upgrade a port-owned processing facility.",
+        "rationale": "Suggested next step: Determine which infrastructure is managed by the port and which by the tenant. No open purchase or unassigned budget has been confirmed."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Port Muskogee facility upgrades",
+        "publisher": "Oklahoma Department of Commerce",
+        "url": "https://www.okcommerce.gov/webco-industries-selects-port-muskogee-to-expand-its-oklahoma-operations/",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "OK-MUS-WEB"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "OK-MUS-WEB",
+        "Steel processing"
+      ]
+    },
+    {
+      "id": "OK-TUL-PARK",
+      "title": "Planned Tulsa composites facility",
+      "organization": {
+        "name": "Park Aerospace",
+        "role": "company"
+      },
+      "location": {
+        "city": "Tulsa",
+        "region": "OK",
+        "country": "US",
+        "precision": "city"
+      },
+      "industry": {
+        "label": "Aerospace",
+        "sector": "defense-aerospace"
+      },
+      "eventType": "facility_expansion",
+      "discoveredAt": "2026-12-30T12:30:00Z",
+      "reviewBy": "2026-12-31",
+      "deadline": {
+        "date": null,
+        "kind": "none",
+        "isEstimated": false
+      },
+      "opportunity": {
+        "summary": "Oklahoma Commerce projected completion in 2028 for the proposed airport manufacturing facility.",
+        "rationale": "Suggested next step: Track the design schedule and find out when vendors will be reviewed. No open purchase or unassigned budget has been confirmed."
+      },
+      "classification": "confirmed_event",
+      "source": {
+        "name": "Planned Tulsa composites facility",
+        "publisher": "Oklahoma Department of Commerce",
+        "url": "https://www.okcommerce.gov/park-aerospace-chooses-tulsa-international-airport-for-new-advanced-composite-materials-facility/",
+        "retrievedAt": "2026-12-30T12:30:00Z",
+        "recordId": "OK-TUL-PARK"
+      },
+      "verification": {
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-30T12:30:00Z",
+        "method": "Reviewed against the linked public record. Check for later changes before acting."
+      },
+      "isDemonstration": false,
+      "tags": [
+        "Regional watch",
+        "OK-TUL-PARK",
+        "Aerospace"
+      ]
+    }
+  ]
+}
