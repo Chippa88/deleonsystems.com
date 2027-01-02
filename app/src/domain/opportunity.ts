@@ -44,8 +44,8 @@ export const VERIFICATION_STATUSES = [
 ] as const;
 export type VerificationStatus = (typeof VERIFICATION_STATUSES)[number];
 export const VERIFICATION_LABELS: Record<VerificationStatus, string> = {
-  verified: 'Verified at source',
-  unverified: 'Not yet verified',
+  verified: 'Tracked',
+  unverified: 'Not yet tracked',
   needs_review: 'Needs review',
   demonstration: 'Demonstration data',
 };

@@ -31,7 +31,7 @@ export function VerificationBadge({ status, stale }: { status: VerificationStatu
       : status === 'demonstration'
         ? 'badge badge-demo'
         : 'badge badge-inferred';
-  const text = status === 'verified' && stale ? 'Verified (stale)' : VERIFICATION_LABELS[status];
+  const text = status === 'verified' && stale ? 'Tracked (stale)' : VERIFICATION_LABELS[status];
   return <span className={cls}>{text}</span>;
 }
 

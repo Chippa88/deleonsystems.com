@@ -33,7 +33,7 @@ export function ReportsPage() {
   usePageMeta({
     title: slug ? 'Intelligence Report' : 'Intelligence Reports Library',
     description:
-      'Data-derived commercial intelligence briefings computed directly from verified USAspending, Grants.gov and GPU benchmark telemetry.',
+      'Data-derived commercial intelligence briefings computed directly from tracked USAspending, Grants.gov and GPU benchmark telemetry.',
     path: slug ? `/reports/${slug}` : '/reports',
   });
 
@@ -95,7 +95,7 @@ export function ReportsPage() {
         methodology:
           'Computed directly in-browser from data/feeds/contract-renewals.json, ingested from USAspending.gov (spending_by_award, contract types A–D). Obligated totals represent historical award obligations and do not guarantee follow-on contract ceilings.',
         metrics: [
-          { label: 'Verified awards', value: formatInt(renewals.length) },
+          { label: 'Tracked awards', value: formatInt(renewals.length) },
           { label: 'Obligated total', value: formatUsd(totalRenewalValue, true) },
           { label: 'States covered', value: String(stateMap.size) },
           {
@@ -241,7 +241,7 @@ export function ReportsPage() {
               <div className="row-wrap" style={{ marginBottom: '0.5rem' }}>
                 <span className="badge">{activeReport.category}</span>
                 <span className={`badge ${activeReport.status === 'verified' ? 'badge-verified' : 'badge-demo'}`}>
-                  {activeReport.status === 'verified' ? 'Computed from verified data' : 'Demonstration format'}
+                  {activeReport.status === 'verified' ? 'Computed from tracked data' : 'Demonstration format'}
                 </span>
                 <span className="mono dim" style={{ fontSize: '0.78rem' }}>
                   Updated {formatDate(activeReport.publishedDate)}
@@ -336,7 +336,7 @@ export function ReportsPage() {
             <span className="eyebrow">Briefings &amp; data synthesis</span>
             <h1>Intelligence Reports Library</h1>
             <p className="page-lede">
-              Print-ready analytical briefings generated dynamically from DeLeon Systems verified feeds and audited GPU
+              Print-ready analytical briefings generated dynamically from DeLeon Systems tracked feeds and audited GPU
               benchmarks. Zero static marketing PDFs or fabricated statistics.
             </p>
           </div>
@@ -376,7 +376,7 @@ export function ReportsPage() {
                 <div className="row-wrap" style={{ gap: '0.35rem' }}>
                   <span className="badge">{r.category}</span>
                   <span className={`badge ${r.status === 'verified' ? 'badge-verified' : 'badge-demo'}`}>
-                    {r.status === 'verified' ? 'Verified data' : 'Demonstration format'}
+                    {r.status === 'verified' ? 'Tracked data' : 'Demonstration format'}
                   </span>
                 </div>
                 <span className="mono dim" style={{ fontSize: '0.76rem' }}>

@@ -21,7 +21,7 @@ export function MapPage() {
   usePageMeta({
     title: 'Interactive Opportunity Map',
     description:
-      'Explore geographic distribution of verified federal contract renewals, grants, bids and expansion signals across the United States.',
+      'Explore geographic distribution of tracked federal contract renewals, grants, bids and expansion signals across the United States.',
     path: '/map',
   });
 
@@ -131,7 +131,7 @@ export function MapPage() {
                   checked={verifiedOnly}
                   onChange={(e) => setVerifiedOnly(e.target.checked)}
                 />
-                <span>Verified records only (hide demo)</span>
+                <span>Tracked records only (hide demo)</span>
               </span>
             </label>
           </div>
@@ -154,7 +154,7 @@ export function MapPage() {
                     <tr>
                       <th>Region</th>
                       <th className="num">Records</th>
-                      <th className="num">Verified</th>
+                      <th className="num">Tracked</th>
                       <th className="num">Reported value</th>
                     </tr>
                   </thead>

@@ -27,13 +27,13 @@ const ROUTES: RouteMeta[] = [
     path: '/explorer',
     title: 'Opportunity Intelligence Explorer · DeLeon Systems',
     description:
-      'Search, filter and export verified federal contract renewals, business funding opportunities, bid solicitations and expansion signals.',
+      'Search, filter and export tracked federal contract renewals, business funding opportunities, bid solicitations and expansion signals.',
   },
   {
     path: '/map',
     title: 'Interactive Opportunity Map · DeLeon Systems',
     description:
-      'Explore geographic distribution of verified federal contract renewals, grants, bids and expansion signals across the United States.',
+      'Explore geographic distribution of tracked federal contract renewals, grants, bids and expansion signals across the United States.',
   },
   {
     path: '/contract-renewals',
@@ -67,7 +67,7 @@ const ROUTES: RouteMeta[] = [
     path: '/reports',
     title: 'Intelligence Reports Library · DeLeon Systems',
     description:
-      'Data-derived commercial intelligence briefings computed directly from verified USAspending, Grants.gov and GPU benchmark telemetry.',
+      'Data-derived commercial intelligence briefings computed directly from tracked USAspending, Grants.gov and GPU benchmark telemetry.',
   },
   {
     path: '/pricing',
@@ -186,7 +186,7 @@ function main() {
         path: `/reports/${slug}`,
         title: 'Intelligence Reports Library · DeLeon Systems',
         description:
-          'Data-derived commercial intelligence briefings computed directly from verified USAspending, Grants.gov and GPU benchmark telemetry.',
+          'Data-derived commercial intelligence briefings computed directly from tracked USAspending, Grants.gov and GPU benchmark telemetry.',
       }),
     );
   }

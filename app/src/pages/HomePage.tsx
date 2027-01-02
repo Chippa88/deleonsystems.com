@@ -62,7 +62,7 @@ export function HomePage() {
         <div className="stack-md" style={{ maxWidth: '78ch' }}>
           <span className="eyebrow">DeLeon Systems · Commercial Intelligence</span>
           <h1 style={{ fontSize: 'clamp(2.1rem, 4.4vw, 3.35rem)', lineHeight: 1.08 }}>
-            Source-verified commercial intelligence for contractors, suppliers and operators.
+            Tracked commercial intelligence for contractors, suppliers and operators.
           </h1>
           <p className="page-lede" style={{ marginTop: 0 }}>
             Track expiring federal contracts, small-business funding programs, public bids and regional expansion
@@ -118,14 +118,14 @@ export function HomePage() {
 
       <section style={{ padding: '2rem 0' }} aria-label="Live feed telemetry">
         {bundle.isLoading ? (
-          <LoadingPanel label="Loading verified intelligence feeds…" rows={2} />
+          <LoadingPanel label="Loading tracked intelligence feeds…" rows={2} />
         ) : bundle.isError ? (
           <ErrorPanel title="Unable to load intelligence feeds" error={bundle.error} onRetry={() => bundle.refetch()} />
         ) : (
           <>
             <div className="kpi-strip">
               <div className="kpi-card">
-                <span className="kpi-label">Verified public records at collection</span>
+                <span className="kpi-label">Tracked public records at collection</span>
                 <span className="kpi-value teal">{formatInt(stats.verifiedCount)}</span>
                 <span className="kpi-sub">
                   Federal and regional records · demos excluded
@@ -289,7 +289,7 @@ export function HomePage() {
             <p className="muted" style={{ fontSize: '0.9rem' }}>
               Every opportunity in this platform is validated at ingest and again in the browser against a strict Zod
               schema requiring an immutable ID, organization, geography, industry, discovery timestamp, deadline,
-              original HTTPS source URL, verification method and last-verified timestamp.
+              original HTTPS source URL, collection method and last-tracked timestamp.
             </p>
             <ul className="muted" style={{ paddingLeft: '1.15rem', margin: '0.25rem 0 0', fontSize: '0.88rem' }}>
               <li>

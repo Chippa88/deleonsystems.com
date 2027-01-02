@@ -266,7 +266,7 @@ export function OpportunityExplorerView({
         </div>
 
         <div className="filter-section">
-          <h3>Verification status</h3>
+          <h3>Record status</h3>
           <div className="checkbox-list">
             {VERIFICATION_STATUSES.filter((s) => (statusCounts.get(s) ?? 0) > 0).map((s) => (
               <label key={s} className="checkbox-row">
@@ -423,7 +423,7 @@ export function OpportunityExplorerView({
                   <div className="opp-footer">
                     <div className="row-wrap" style={{ gap: '0.9rem' }}>
                       <span className="mono">Deadline: {formatDate(opp.deadline.date)}</span>
-                      <span className="mono">Verified: {formatDate(opp.verification.lastVerifiedAt)}</span>
+                      <span className="mono">Tracked: {formatDate(opp.verification.lastVerifiedAt)}</span>
                       <span>{opp.source.name}</span>
                     </div>
                     <div className="row-wrap" style={{ gap: '0.4rem' }}>

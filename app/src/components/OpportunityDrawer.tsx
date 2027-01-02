@@ -228,7 +228,7 @@ export function OpportunityDrawer({ opportunity, onClose, saved, onToggleSave }:
               <dd className="mono">{formatDateTime(opportunity.discoveredAt)}</dd>
             </div>
             <div>
-              <dt>Last verified</dt>
+              <dt>Last tracked</dt>
               <dd className="mono">{formatDateTime(opportunity.verification.lastVerifiedAt)}</dd>
             </div>
             <div>

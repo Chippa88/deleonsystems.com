@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const APP_ROUTES = [
-  { path: '/', heading: /Source-verified commercial intelligence/i },
+  { path: '/', heading: /Tracked commercial intelligence/i },
   { path: '/explorer', heading: /Opportunity Intelligence Explorer/i },
   { path: '/map', heading: /Interactive Opportunity Map/i },
   { path: '/contract-renewals', heading: /Government Contract Renewal Tracker/i },
@@ -54,7 +54,7 @@ test.describe('DeLeon Systems Commercial Intelligence Platform', () => {
 
   test('homepage search, explorer filtering, inspection drawer and watchlist flow', async ({ page }) => {
     await page.goto('/', { waitUntil: 'networkidle' });
-    await expect(page.getByText(/Verified public records/i)).toBeVisible();
+    await expect(page.getByText(/Tracked public records/i)).toBeVisible();
 
     await page.getByLabel(/Search commercial opportunities/i).fill('Oklahoma');
     await page.getByRole('button', { name: 'Search Explorer' }).click();

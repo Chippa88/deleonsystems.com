@@ -17,7 +17,7 @@ export const COMMERCIAL_PLANS: PlanDefinition[] = [
     seatsIncluded: '1 user (browser-local watchlists)',
     refreshCadence: 'Daily static feed snapshot',
     highlights: [
-      'Full searchable explorer across verified federal feeds',
+      'Full searchable explorer across tracked federal feeds',
       'Interactive US geographic map and NAICS sector filters',
       'CSV export of filtered views (client-side, zero upload)',
       'Complete GPU Benchmark Laboratory and raw lane audit',

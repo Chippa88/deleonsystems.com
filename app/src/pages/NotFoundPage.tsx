@@ -14,7 +14,7 @@ export function NotFoundPage() {
         <span className="badge mono">HTTP 404</span>
         <h1>Page not found</h1>
         <p className="muted">
-          The route you requested does not exist. Explore our verified commercial feeds or visit the founder portfolio.
+          The route you requested does not exist. Explore our tracked commercial feeds or visit the founder portfolio.
         </p>
         <div className="row-wrap">
           <Link to="/" className="btn btn-primary btn-sm">

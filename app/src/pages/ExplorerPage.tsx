@@ -6,7 +6,7 @@ export function ExplorerPage() {
   usePageMeta({
     title: 'Opportunity Intelligence Explorer',
     description:
-      'Search, filter and export verified federal contract renewals, business funding opportunities, bid solicitations and expansion signals.',
+      'Search, filter and export tracked federal contract renewals, business funding opportunities, bid solicitations and expansion signals.',
     path: '/explorer',
   });
 
@@ -20,7 +20,7 @@ export function ExplorerPage() {
             <span className="eyebrow">Unified intelligence index</span>
             <h1>Opportunity Intelligence Explorer</h1>
             <p className="page-lede">
-              Filter across all ingested feeds by geography, NAICS industry sector, event type, verification status and
+              Filter across all ingested feeds by geography, NAICS industry sector, event type, record status and
               deadline window. Filters synchronize with the URL for bookmarking and team sharing.
             </p>
           </div>

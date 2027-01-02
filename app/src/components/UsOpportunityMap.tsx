@@ -165,7 +165,7 @@ export function UsOpportunityMap({ opportunities, selectedRegion, onSelectRegion
                 {activeInfo.name} ({activeInfo.code})
               </strong>
               : <span className="mono">{formatInt(activeInfo.count)}</span> records (
-              <span className="mono teal">{formatInt(activeInfo.verifiedCount)}</span> verified,{' '}
+              <span className="mono teal">{formatInt(activeInfo.verifiedCount)}</span> tracked,{' '}
               <span className="mono">{formatInt(activeInfo.demoCount)}</span> demo)
               {activeInfo.totalValueUsd > 0 && (
                 <span>
